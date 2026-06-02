@@ -2,10 +2,10 @@
 // VWCDC - ESP32 CD Changer Emulator
 // =============================================================================
 // Created: 2024-03-01
-// Last Modified: 2025-03-16
+// Last Modified: 2026-06-02
 // Created by: Daniel Kern (NullString1)
-// Description: Emulates CD changer for VW/Audi/Skoda/Seat head units to enable
-//              AUX input from phone or bluetooth modules.
+// Modified by: Mateusz Wrobel (wrobel111)
+// Description: Emulates CD changer for VW/Audi/Skoda/Seat head units and cooperate with phone by bluetooth module.
 // Related Projects: tomaskovacik/vwcdavr, shyd/avr-raspberry-pi-vw-beta-vag-cdc-faker,
 //                   k9spud/vwcdpic
 // License: GPL-3.0
@@ -30,7 +30,7 @@
 // 1. SPI OUTPUT (ESP -> Radio): Used to tell the radio about our "CD changer"
 //    - 8 bytes sent at 62.5kHz MSB first, SPI Mode 1
 //    - Byte timing: 874µs between each byte
-//    - Format: 0x34, CD#, TR#, MIN, SEC, MODE, CHECKSUM, 0x3C
+//    - Format: 0x34, CD#, TR#, MIN, SEC, MODE, STATUS, 0x3C
 //    - Sent continuously every ~50ms to maintain connection
 //
 // 2. PULSE-WIDTH INPUT (Radio -> ESP): Used to receive button presses from radio
@@ -61,37 +61,76 @@
 // =============================================================================
 
 // Uncomment to enable debug output on Serial (9600 baud)
-// #define DEBUG
+#define DEBUG
 
 // =============================================================================
-// CDC PROTOCOL CONSTANTS - OUTPUT (ESP -> Radio)
+// CDC PROTOCOL CONSTANTS - INPUT (RADIO -> ESP)
 // =============================================================================
-// These define the byte values used in our SPI messages to the radio
+// These define the byte values used in our pulse-width messages from the radio
 
-#define CDC_PREFIX1 0x53      // First byte of all status packets (0x34 or 0x74)
-#define CDC_PREFIX2 0x2C      // Second byte (used in command validation)
+#define CDC_PREFIX1   0x53      // First byte of radio -> changer command packet
+#define CDC_PREFIX2   0x2C      // Second byte of radio -> changer command packet
 
-#define CDC_END_CMD 0x14      // End command marker
-#define CDC_PLAY 0xE4         // Play button command
-#define CDC_STOP 0x10         // Stop button command
-#define CDC_NEXT 0xF8         // Next track button
-#define CDC_PREV 0x78         // Previous track button
-#define CDC_SEEK_FWD 0xD8     // Seek forward
-#define CDC_SEEK_RWD 0x58     // Seek reverse
-#define CDC_CD1 0x0C          // Select CD 1
-#define CDC_CD2 0x8C          // Select CD 2
-#define CDC_CD3 0x4C          // Select CD 3
-#define CDC_CD4 0xCC          // Select CD 4
-#define CDC_CD5 0x2C          // Select CD 5
-#define CDC_CD6 0xAC          // Select CD 6
-#define CDC_SCAN 0xA0         // Scan mode
-#define CDC_SFL 0x60          // Shuffle mode
-#define CDC_PLAY_NORMAL 0x08  // Normal play mode
+#define CDC_LOAD_CD        0x01  // Load CD command, usually not used
+#define CDC_PLAY_HOLD      0x03  // Mix button held down, RCD300 only
+#define CDC_ENABLE_MK      0x08  // Enable command, Mk/Concert1 variant
+#define CDC_CD1            0x0C  // Select CD 1
+#define CDC_DISABLE        0x10  // Head unit mode change / disable playing
+#define CDC_CHANGE_CD      0x14  // Change CD marker, changer ignores, no ACK
+#define CDC_PREV_CD        0x18  // Previous CD, Audi Concert head unit
+#define CDC_CD5            0x2C  // Select CD 5
+#define CDC_TP_INFO        0x30  // TP info / TP button pressed
+#define CDC_NEXT_CD        0x38  // Mk Concert1 LOAD CD / MINQUIRY; sometimes next CD
+#define CDC_CD3            0x4C  // Select CD 3
+#define CDC_SEEK_RWD       0x58  // Seek reverse
+#define CDC_MIX_CD         0x60  // MIX current disc
+#define CDC_UP_MK3         0x68  // UP, Mk3 head unit
+#define CDC_PREV           0x78  // Previous track / DOWN
+#define CDC_CD2            0x8C  // Select CD 2
+#define CDC_SCAN           0xA0  // Scan mode
+#define CDC_POWER_ON_CD    0xA4  // Power ON CD mode / Audi Concert init signal
+#define CDC_DOWN_MK3       0xA8  // DOWN, Mk3 head unit only
+#define CDC_CD6            0xAC  // Select CD 6
+#define CDC_CD4            0xCC  // Select CD 4
+#define CDC_SEEK_FWD       0xD8  // Seek forward
+#define CDC_MIX_ALL        0xE0  // MIX all discs
+#define CDC_ENABLE         0xE4  // Enable / CDC active
+#define CDC_NEXT           0xF8  // Next track / UP
 
-// Playback mode constants (sent in byte 5 of status packet)
-#define MODE_PLAY 0xFF        // Normal playback
-#define MODE_SHFFL 0x55       // Shuffle mode
-#define MODE_SCAN 0x00        // Scan mode
+// =============================================================================
+// CDC OUTPUT FRAME TYPES - ESP -> Radio
+// =============================================================================
+
+#define CDC_FRAME_IDLE          0x74
+#define CDC_FRAME_STATUS        0x34
+
+#define CDC_FRAME_IDLE_END      0x7C
+#define CDC_FRAME_STATUS_END    0x3C
+
+// =============================================================================
+// CDC OUTPUT FRAME PLAYBACK MODE BYTES - byte B5 in ESP -> radio frames
+// =============================================================================
+// These define the mode/status byte values we send to the radio in our status packets
+
+#define CDC_FRAME_PLAYBACK_MODE_NORMAL      0xFF  // Normal playback / no mix / no scan
+#define CDC_FRAME_PLAYBACK_MODE_ANNOUNCE    0xB7  // Disc announce frame mode
+
+// These still need verification on your radio:
+#define CDC_FRAME_PLAYBACK_MODE_SCAN        0x00  // TODO: verify
+#define CDC_FRAME_PLAYBACK_MODE_SHUFFLE     0x55  // TODO: verify
+
+// =============================================================================
+// CDC OUTPUT FRAME STATE BYTES - byte B6 in ESP -> radio frames
+// =============================================================================
+// These define the state byte values we send to the radio in our status packets
+
+
+#define CDC_FRAME_STATE_IDLE       0x8F  // Idle / presence frame state
+#define CDC_FRAME_STATE_INIT_PLAY  0xEF  // Init-play state
+#define CDC_FRAME_STATE_LEAD_IN    0xAE  // Play lead-in state
+#define CDC_FRAME_STATE_PLAY       0xCF  // Normal play state
+#define CDC_FRAME_STATE_ANNOUNCE   0xFF  // Disc announce / loaded-disc frame
+
 
 // =============================================================================
 // HARDWARE PIN DEFINITIONS
@@ -122,12 +161,29 @@
 #ifdef DEBUG
 #define DEBUG_PRINT(x) Serial.print(x)
 #define DEBUG_PRINTLN(x) Serial.println(x)
+#define DEBUG_PRINT_HEX(x) Serial.print(x, HEX)
 #define DEBUG_PRINTLN_HEX(x) Serial.println(x, HEX)
 #else
 #define DEBUG_PRINT(x)
 #define DEBUG_PRINTLN(x)
+#define DEBUG_PRINT_HEX(x)
 #define DEBUG_PRINTLN_HEX(x)
 #endif
+
+// =============================================================================
+// STATE od CDC (CD CHANGER) - used for tracking current state of the emulated CD changer
+// =============================================================================
+
+enum CdcState {
+  CDC_STATE_IDLE,
+  CDC_STATE_INIT_PLAY,
+  CDC_STATE_ANNOUNCE_DISC,
+  CDC_STATE_LEAD_IN,
+  CDC_STATE_PLAY,
+  CDC_STATE_DISABLED,
+  CDC_STATE_SEEK_FORWARD,
+  CDC_STATE_SEEK_REVERSE
+};
 
 // =============================================================================
 // GLOBAL VARIABLES
@@ -147,12 +203,58 @@ volatile bool input_enabled = false;
 // Current playback state - these are sent to the radio in our status packets
 uint8_t cd = 1;      // Current CD number (1-6)
 uint8_t tr = 1;      // Current track number (1-99)
-uint8_t mode = MODE_PLAY;  // Current playback mode
+uint8_t playback_mode = CDC_FRAME_PLAYBACK_MODE_NORMAL;  // Current playback mode
+
+// Number of CDs currently "loaded" in the changer (1-6), You can set this to match the number of CDs you want to emulate. 
+// The radio will show this number in the display and allow you to select between them. 
+uint8_t cd_loaded = 4; 
 
 // Queue for storing decoded commands - the RMT task decodes commands and places
 // them here, then the main loop processes them. This prevents blocking the
 // RMT peripheral.
 QueueHandle_t cmd_queue;
+
+// Acknowledgment packet counter - when we receive a command, we set this to 1
+volatile uint8_t ackPackets = 0;
+
+
+// Initial state of the CDC emulator
+CdcState cdc_state = CDC_STATE_IDLE;
+static unsigned long cdc_state_timestamp = 0;
+static const unsigned long CDC_SEEK_TIMEOUT_MS = 1000;
+static const unsigned long CD_SELECT_NEXTCD_GUARD_MS = 250;
+
+static const char* cdc_state_to_string(CdcState state) {
+  switch (state) {
+    case CDC_STATE_IDLE: return "IDLE";
+    case CDC_STATE_INIT_PLAY: return "INIT_PLAY";
+    case CDC_STATE_ANNOUNCE_DISC: return "ANNOUNCE_DISC";
+    case CDC_STATE_LEAD_IN: return "LEAD_IN";
+    case CDC_STATE_PLAY: return "PLAY";
+    case CDC_STATE_DISABLED: return "DISABLED";
+    case CDC_STATE_SEEK_FORWARD: return "SEEK_FORWARD";
+    case CDC_STATE_SEEK_REVERSE: return "SEEK_REVERSE";
+    default: return "UNKNOWN";
+  }
+}
+
+static void set_cdc_state(CdcState newState) {
+  if (cdc_state == newState) {
+    return;
+  }
+  cdc_state = newState;
+  cdc_state_timestamp = millis();
+  DEBUG_PRINT("[STATE] -> ");
+  DEBUG_PRINTLN(cdc_state_to_string(newState));
+}
+
+static void update_cdc_state() {
+  if (cdc_state == CDC_STATE_SEEK_FORWARD || cdc_state == CDC_STATE_SEEK_REVERSE) {
+    if ((millis() - cdc_state_timestamp) >= CDC_SEEK_TIMEOUT_MS) {
+      set_cdc_state(CDC_STATE_PLAY);
+    }
+  }
+}
 
 // =============================================================================
 // FUNCTION: send_package
@@ -162,7 +264,7 @@ QueueHandle_t cmd_queue;
 // The VAG CDC protocol expects:
 // - SPI at 62.5kHz, MSB first, Mode 1
 // - 874µs delay between each byte
-// - Packet format: CMD, CD_INV, TR_INV, 0xFF, 0xFF, MODE, CHECKSUM, END
+// - Packet format: CMD, CD_INV, TR_INV, 0xFF, 0xFF, MODE, STATE, END
 //
 // Arguments:
 //   c0-c7: The 8 bytes to send
@@ -178,6 +280,13 @@ QueueHandle_t cmd_queue;
 // =============================================================================
 void send_package(uint8_t c0, uint8_t c1, uint8_t c2, uint8_t c3, uint8_t c4, uint8_t c5, uint8_t c6, uint8_t c7) {
   // Configure SPI: 62.5kHz clock, MSB first, Mode 1 (clock idle low, sample on rising edge)
+
+ if (ackPackets > 0) {
+    c0 &= ~0x20;
+    c7 &= ~0x20;
+    ackPackets--;
+  }
+
   SPI.beginTransaction(SPISettings(62500, MSBFIRST, SPI_MODE1));
   
   // Send each byte with precise 874µs delay between bytes
@@ -200,6 +309,37 @@ void send_package(uint8_t c0, uint8_t c1, uint8_t c2, uint8_t c3, uint8_t c4, ui
   
   // Release SPI bus
   SPI.endTransaction();
+}
+
+// =============================================================================
+// FUNCTION: request_ack
+// =============================================================================
+// Sets the acknowledgment flag to indicate that the next 2 packets should have
+// the ACK bit cleared. This is used to signal the radio that we've received a command and are
+// processing it. The radio will show a visual acknowledgment (e.g. flashing CD number) when it receives a packet with the ACK bit cleared.
+// The ACK bit is bit 5 (0x20) in the first and last byte of the packet. By clearing this bit in the next 2 packets, we can create a visible acknowledgment on the radio's display. 
+// This mimics the behavior of the original AVR-based VWCDC implementations, which also used a similar ACK mechanism to provide feedback to the user.
+// ==============================================================================
+
+void request_ack() {
+  ackPackets = 2;  // ACK through the next 2 packets
+}
+
+// =============================================================================
+// FUNCTION: toBCD
+// =============================================================================
+// Converts a decimal value (0-99) to Binary-Coded Decimal (BCD) format.
+// BCD encodes each decimal digit in 4 bits, so the value 45 would be 0x45 in BCD.
+// Arguments:
+//   val: Decimal value to convert (0-99)
+// Returns:
+//   BCD representation of the input value
+// Notes:
+//   - If the input value is greater than 99, it will be capped at 99 to fit in two BCD digits.
+// ==============================================================================
+static inline uint8_t toBCD(uint8_t val) {
+  if (val > 99) val = 99;
+  return ((val / 10) << 4) | (val % 10);
 }
 
 // =============================================================================
@@ -228,7 +368,7 @@ uint8_t decode_command(uint32_t raw_cmd) {
   uint8_t byte0 = (raw_cmd >> 24) & 0xFF;  // First byte
   uint8_t byte1 = (raw_cmd >> 16) & 0xFF;  // Second byte
   uint8_t byte2 = (raw_cmd >> 8) & 0xFF;   // Command byte
-  uint8_t byte3 = raw_cmd & 0xFF;           // Checksum byte
+  uint8_t byte3 = raw_cmd & 0xFF;          // Checksum byte
   
   // Validate prefix bytes
   if (byte0 != CDC_PREFIX1 || byte1 != CDC_PREFIX2) {
@@ -269,52 +409,65 @@ uint8_t decode_command(uint32_t raw_cmd) {
 //
 // Returns: true if successfully decoded 32 bits, false otherwise
 // =============================================================================
+
 bool rmt_decoder(const rmt_item32_t* item, size_t num_items, uint32_t* decoded_cmd) {
-  // Need at least 64 items to represent 32 bits of data (start + 32 bits + stop)
-  if (num_items < 64) {
+  // Need at least 34 items (1 start + 32 data bits + 1 stop)
+  if (num_items < 34) {
     return false;
   }
   
   uint32_t cmd = 0;
-  int bit_pos = 0;  // Track which bit position we're on (0-31)
+  int bit_count = 0;
   
   // Iterate through each RMT item (pulse pair)
-  for (int i = 0; i < num_items && bit_pos < 32; i++) {
-    uint32_t duration0 = item[i].duration0;  // First level duration (ticks/µs)
-    uint32_t duration1 = item[i].duration1;  // Second level duration
+  // Skip item 0 (start bit)
+  for (int i = 1; i < num_items && bit_count < 32; i++) {
+    uint32_t duration0 = item[i].duration0;  // HIGH duration
+    uint32_t duration1 = item[i].duration1;  // LOW duration
     
-    // Skip items that don't represent data (we're looking for LOW-HIGH pairs)
-    // level0=1 means signal went HIGH first (not our inverted format)
-    if (item[i].level0 == 1 || item[i].level1 == 0) {
+    // Skip malformed items
+    if (duration0 < 500) continue;
+    
+    // Check if this is a data bit (not start/stop)
+    if (item[i].level0 != 1 || item[i].level1 != 0) {
       continue;
     }
     
-    // Decode based on pulse widths (values in µs due to clock divider)
-    // The protocol uses ~600µs base, so we use ranges to tolerate timing variation
-    
-    // Logic 0: LOW ~600µs + HIGH ~600µs = ~1200µs total
-    // In our timing: duration0 ~7-11 ticks (7-11µs), duration1 ~3-6 ticks (3-6µs)
-    // Note: values scaled by 1000 due to timing calibration
-    if (duration0 >= 7 && duration0 <= 11 && duration1 >= 3 && duration1 <= 6) {
-      cmd |= (0 << bit_pos);  // Write a 0 bit
-      bit_pos++;
+    // Decode bit: 0 or 1
+    // Put bits from MSB side (31 downward)
+    uint8_t bit_value = (duration1 >= 1000) ? 1 : 0;
+    if (bit_value) {
+      cmd |= (1 << (31 - bit_count));  // 1 bit at MSB side
     }
-    // Logic 1: LOW ~600µs + HIGH ~1700µs = ~2300µs total
-    else if (duration0 >= 7 && duration0 <= 11 && duration1 >= 12 && duration1 <= 20) {
-      cmd |= (1 << bit_pos);  // Write a 1 bit
-      bit_pos++;
-    }
-    // If neither matches, it's likely a start/stop bit or noise - skip it
+    bit_count++;
   }
   
   // Successfully decoded all 32 bits?
-  if (bit_pos >= 32) {
+  if (bit_count >= 32) {
     *decoded_cmd = cmd;
+    
+    // Debug: show all 4 bytes decoded
+    #ifdef DEBUG
+      uint8_t b0 = (cmd >> 24) & 0xFF;
+      uint8_t b1 = (cmd >> 16) & 0xFF;
+      uint8_t b2 = (cmd >> 8) & 0xFF;
+      uint8_t b3 = cmd & 0xFF;
+      DEBUG_PRINT("[DECODER] Bytes: 0x");
+      DEBUG_PRINT_HEX(b0);
+      DEBUG_PRINT(" 0x");
+      DEBUG_PRINT_HEX(b1);
+      DEBUG_PRINT(" 0x");
+      DEBUG_PRINT_HEX(b2);
+      DEBUG_PRINT(" 0x");
+      DEBUG_PRINTLN_HEX(b3);
+    #endif
+    
     return true;
   }
   
   return false;
 }
+
 
 // =============================================================================
 // FUNCTION: rmt_task
@@ -334,44 +487,58 @@ bool rmt_decoder(const rmt_item32_t* item, size_t num_items, uint32_t* decoded_c
 // - No dropped data when buttons are pressed rapidly
 // =============================================================================
 void rmt_task(void* arg) {
-  (void) arg;  // Suppress unused parameter warning
+  (void) arg;
   
   size_t rx_size = 0;
+  static int receive_count = 0;
+  static int valid_count = 0;
   
-  // Main loop - wait for RMT data
+  DEBUG_PRINTLN("[RMT TASK] Started, waiting for signals...");
+  
   while (1) {
-    // Blocking call - waits up to 100ms for data
     rmt_item32_t* item = (rmt_item32_t*) xRingbufferReceive(rmt_ringbuf, &rx_size, 100);
     
     if (item) {
+      receive_count++;
       uint32_t decoded_cmd = 0;
       
       // Try to decode the raw pulse data
       if (rmt_decoder(item, rx_size / 4, &decoded_cmd)) {
+        valid_count++;
         uint8_t cmd = decode_command(decoded_cmd);
         
         // Only process valid commands after initialization is complete
         if (cmd != 0 && input_enabled) {
           // Send command to queue (non-blocking, 0 timeout)
-          xQueueSend(cmd_queue, &cmd, 0);
-          DEBUG_PRINT("CMD: 0x");
-          DEBUG_PRINTLN_HEX(cmd);
+          if (xQueueSend(cmd_queue, &cmd, 0) == pdTRUE) {
+            DEBUG_PRINT("[RMT] Queued CMD: 0x");
+            DEBUG_PRINTLN_HEX(cmd);
+          }
+        } else if (cmd == 0) {
+          DEBUG_PRINT("[RMT] Bad checksum on: 0x");
+          DEBUG_PRINTLN_HEX(decoded_cmd);
         }
-        #ifdef DEBUG
-        else if (cmd == 0) {
-          // Print raw data for debugging protocol issues
-          DEBUG_PRINT("RAW: ");
-          DEBUG_PRINTLN(decoded_cmd, HEX);
-        }
-        #endif
+      } else {
+        DEBUG_PRINTLN("[RMT] Decoder failed - not enough bits?");
       }
       
-      // Return item to ring buffer
+      // Return item to ring buffer - CRITICAL for cleanup
       vRingbufferReturnItem(rmt_ringbuf, (void*) item);
+    } else {
+      // No data - print status every ~10 seconds
+      static unsigned long last_status = 0;
+      if (millis() - last_status > 10000) {
+        DEBUG_PRINT("[RMT] Status: Received ");
+        DEBUG_PRINT(receive_count);
+        DEBUG_PRINT(" packets, ");
+        DEBUG_PRINT(valid_count);
+        DEBUG_PRINT(" valid, input_enabled=");
+        DEBUG_PRINTLN(input_enabled ? "YES" : "NO");
+        last_status = millis();
+      }
     }
   }
   
-  // Should never reach here
   vTaskDelete(NULL);
 }
 
@@ -394,7 +561,7 @@ void rmt_task(void* arg) {
 // =============================================================================
 void setup_rmt_input() {
   // Configure RMT channel 0 for receiver using legacy driver
-  rmt_config_t rmt_cfg;
+  rmt_config_t rmt_cfg = {};
   rmt_cfg.channel = RMT_CHANNEL_0;
   rmt_cfg.gpio_num = (gpio_num_t)RADIO_OUT_PIN;
   rmt_cfg.clk_div = 80;                // 80MHz / 80 = 1MHz (1 tick = 1µs)
@@ -403,6 +570,7 @@ void setup_rmt_input() {
   
   // RX configuration - enable filter to ignore noise
   rmt_cfg.rx_config.filter_en = true;
+  rmt_cfg.rx_config.filter_ticks_thresh = 100;
   rmt_cfg.rx_config.idle_threshold = 12000;
   
   // Apply configuration
@@ -421,12 +589,16 @@ void setup_rmt_input() {
   // Create queue for decoded commands (8 slots for button mashing)
   cmd_queue = xQueueCreate(8, sizeof(uint8_t));
   
+  DEBUG_PRINT("[RMT] input initialized on GPIO");
+  DEBUG_PRINT(RADIO_OUT_PIN);
+  DEBUG_PRINT(" | RX ringbuf: ");
+  DEBUG_PRINT((rmt_ringbuf != NULL) ? "OK" : "FAIL");
+  DEBUG_PRINT(" | Queue: ");
+  DEBUG_PRINTLN((cmd_queue != NULL) ? "OK" : "FAIL");
+
   // Create the RMT processing task
   // Stack size: 2048 bytes, Priority: 5 (above normal)
   xTaskCreate(rmt_task, "rmt_decoder", 2048, NULL, 5, NULL);
-  
-  DEBUG_PRINT("RMT input initialized on GPIO");
-  DEBUG_PRINTLN(RADIO_OUT_PIN);
 }
 
 // =============================================================================
@@ -451,36 +623,79 @@ void setup_rmt_input() {
 // - These are reflected in the status packets sent to radio
 // =============================================================================
 void process_command(uint8_t cmd) {
+  // Visual feedback - LED toggles when command is processed
+  digitalWrite(LED_PIN, !digitalRead(LED_PIN));
+  
+  DEBUG_PRINT("[PROCESS] Executing CMD: 0x");
+  DEBUG_PRINTLN_HEX(cmd);
+
+  static unsigned long last_cd_select_time = 0;
+  bool skip_ack = false;
+  // Guard against rapid Next CD commands immediately after CD selection - some radios send a Next CD command right after selecting a CD, 
+  // which can cause us to skip to the next CD unintentionally. To prevent this, we ignore any Next CD commands that occur within a short time window (e.g. 250ms) 
+  // after a CD select command.
+  if (cmd == CDC_NEXT_CD && (millis() - last_cd_select_time) < CD_SELECT_NEXTCD_GUARD_MS) { 
+    DEBUG_PRINTLN("  -> Ignored Next CD after CD select");
+    return;
+  }
+
   switch (cmd) {
     // CD Selection: 6 buttons to select which "CD" is playing
-    // In a real implementation, these could map to:
-    // - Playlists on a phone
-    // - Different audio sources
-    // - Saved radio stations
     case CDC_CD1:
+      cd = 1;
+      tr = 1;
+      last_cd_select_time = millis();
+      DEBUG_PRINTLN("  -> CD1 selected");
+      break;
+
     case CDC_CD2:
+      cd = 2;
+      tr = 1;
+      last_cd_select_time = millis();
+      DEBUG_PRINTLN("  -> CD2 selected");
+      break;
+
     case CDC_CD3:
+      cd = 3;
+      tr = 1;
+      last_cd_select_time = millis();
+      DEBUG_PRINTLN("  -> CD3 selected");
+      break;
+
     case CDC_CD4:
+      cd = 4;
+      tr = 1;
+      last_cd_select_time = millis();
+      DEBUG_PRINTLN("  -> CD4 selected");
+      break;
+
     case CDC_CD5:
+      cd = 5;
+      tr = 1;
+      last_cd_select_time = millis();
+      DEBUG_PRINTLN("  -> CD5 selected");
+      break;
+
     case CDC_CD6:
-      cd = cmd;
-      DEBUG_PRINT("CD selected: ");
-      DEBUG_PRINTLN(cd);
+      cd = 6;
+      tr = 1;
+      last_cd_select_time = millis();
+      DEBUG_PRINTLN("  -> CD6 selected");
       break;
 
-    // Play commands - could start Bluetooth playback
-    case CDC_STOP:
-    case CDC_PLAY_NORMAL:
-    case CDC_PLAY:
-      mode = MODE_PLAY;
-      DEBUG_PRINTLN("Play");
+    // Play commands
+    case CDC_ENABLE_MK:
+    case CDC_ENABLE:
+      set_cdc_state(CDC_STATE_PLAY);
+      playback_mode = CDC_FRAME_PLAYBACK_MODE_NORMAL;
+      DEBUG_PRINTLN("  -> Enable / CDC active");
       break;
 
-    // Next track - could send next track command to BT
+    // Next track
     case CDC_NEXT:
       tr++;
       if (tr > 99) tr = 1;
-      DEBUG_PRINT("Next track: ");
+      DEBUG_PRINT("  -> Next: ");
       DEBUG_PRINTLN(tr);
       break;
 
@@ -488,34 +703,207 @@ void process_command(uint8_t cmd) {
     case CDC_PREV:
       if (tr == 1) tr = 99;
       else tr--;
-      DEBUG_PRINT("Prev track: ");
+      DEBUG_PRINT("  -> Prev: ");
       DEBUG_PRINTLN(tr);
       break;
 
-    // Seek buttons - could fast forward/rewind
+    case CDC_NEXT_CD:
+      cd++;
+      if (cd > cd_loaded) cd = 1;
+      tr = 1;
+      DEBUG_PRINT("  -> Next CD: ");
+      DEBUG_PRINTLN(cd);
+      break;
+
+    case CDC_PREV_CD:
+      if (cd == 1) cd = cd_loaded;
+      else cd--;
+      tr = 1;
+      DEBUG_PRINT("  -> Prev CD: ");
+      DEBUG_PRINTLN(cd);
+      break;
+
+    // Seek buttons
     case CDC_SEEK_FWD:
-      DEBUG_PRINTLN("Seek forward");
+      set_cdc_state(CDC_STATE_SEEK_FORWARD);
+      DEBUG_PRINTLN("  -> Seek FWD");
       break;
 
     case CDC_SEEK_RWD:
-      DEBUG_PRINTLN("Seek rewind");
+      set_cdc_state(CDC_STATE_SEEK_REVERSE);
+      DEBUG_PRINTLN("  -> Seek RWD");
       break;
 
     // Mode buttons
     case CDC_SCAN:
-      mode = MODE_SCAN;
-      DEBUG_PRINTLN("Scan mode");
+      set_cdc_state(CDC_STATE_PLAY);
+      playback_mode = CDC_FRAME_PLAYBACK_MODE_SCAN;
+      DEBUG_PRINTLN("  -> Scan");
       break;
 
-    case CDC_SFL:
-      mode = MODE_SHFFL;
-      DEBUG_PRINTLN("Shuffle mode");
+    case CDC_MIX_CD:
+      set_cdc_state(CDC_STATE_PLAY);
+      playback_mode = CDC_FRAME_PLAYBACK_MODE_SHUFFLE;
+      DEBUG_PRINTLN("  -> Shuffle");
       break;
 
-    // Unknown command - could be debugged
+    case CDC_DISABLE:
+      set_cdc_state(CDC_STATE_DISABLED);
+      DEBUG_PRINTLN("  -> Disable / CDC idle");
+      break;
+
+    // End command marker - ignore silently
+    case CDC_CHANGE_CD:
+      DEBUG_PRINTLN("  -> [Ignored] Repeat/service frame");
+      skip_ack = true;  // Don't ACK this command 
+      break;
+
+    // Power-on signal from radio - re-run setup to reset state and ensure we're in sync with radio.
+    case CDC_POWER_ON_CD:
+      DEBUG_PRINTLN("  -> Power-on signal from radio");
+      setup();  // Re-run setup to reset state
+      break;
+
+    // Other commands - ignore (may be radio-specific packets)
     default:
-      DEBUG_PRINT("Unknown command: 0x");
-      DEBUG_PRINTLN_HEX(cmd);
+      break;
+  }
+
+  if (!skip_ack) {
+    request_ack();
+  }
+}
+
+// =============================================================================
+// FUNCTION: send_cdc_state_packet
+// =============================================================================
+// Sends a status packet to the radio based on the current state of the CD changer.
+//
+// This function translates our internal state (CD number, track number, playback mode, and CDC state) into the appropriate byte values for the SPI packet sent to the radio.
+// Description of arguments:
+// - disc: Current CD number (1-6)
+// - track: Current track number (1-99)
+// - playbackModeByte: The mode byte to send (e.g. normal, announce, scan, shuffle)
+// - state: The current CDC state (idle, play, seek, etc.)
+// 
+// =============================================================================
+void send_cdc_state_packet(uint8_t disc, uint8_t track, uint8_t playbackModeByte, CdcState state) {
+
+  if (disc < 1) disc = 1;
+  if (disc > cd_loaded) disc = cd_loaded;
+
+  if (track < 1) track = 1;
+  if (track > 99) track = 99;
+
+  uint8_t trackBCD = toBCD(track);
+
+  switch (state) {
+
+    case CDC_STATE_IDLE:
+    case CDC_STATE_DISABLED:
+      // Idle / presence:
+      // 74 BE FE FF FF FF 8F 7C
+      send_package(
+        CDC_FRAME_IDLE, 
+        (0xBF - disc), 
+        (0xFF - trackBCD), 
+        0xFF, 
+        0xFF, 
+        playbackModeByte, 
+        CDC_FRAME_STATE_IDLE, 
+        CDC_FRAME_IDLE_END
+      );
+      break;
+
+    case CDC_STATE_INIT_PLAY:
+      // Init play:
+      // 34 BE FE FF FF FF EF 3C
+      send_package(
+        CDC_FRAME_STATUS, 
+        (0xBF - disc), 
+        (0xFF - trackBCD), 
+        0xFF, 
+        0xFF,
+        playbackModeByte,
+        CDC_FRAME_STATE_INIT_PLAY,
+        CDC_FRAME_STATUS_END
+      );
+      break;
+    
+     case CDC_STATE_ANNOUNCE_DISC:
+      // Announce current disc loaded:
+      // CD1: 34 2E 66 66 A6 B7 FF 3C
+      // CD2: 34 2D 66 66 A6 B7 FF 3C
+      send_package(
+        CDC_FRAME_STATUS,
+        (0x2F - disc),  // 0x2F - disc gives 0x2E for CD1, 0x2D for CD2, etc. 
+        0x66,                 // 0xFF - 0x99 = 99 tracks
+        0x66,                 // 0xFF - 0x99 = 99 minutes
+        0xA6,                 // 0xFF - 0x59 = 59 seconds
+        playbackModeByte,
+        CDC_FRAME_STATE_ANNOUNCE,
+        CDC_FRAME_STATUS_END
+      );
+      break;
+
+
+    case CDC_STATE_LEAD_IN:
+      // Play lead-in:
+      // 34 BE FE FF FF FF AE 3C
+      send_package(
+        CDC_FRAME_STATUS,
+        (0xBF - disc), 
+        (0xFF - trackBCD),
+        0xFF,
+        0xFF,
+        playbackModeByte,
+        CDC_FRAME_STATE_LEAD_IN,
+        CDC_FRAME_STATUS_END
+      );
+      break;
+
+    case CDC_STATE_PLAY:
+      // Normal play:
+      // 34 BE FE FF FF FF CF 3C
+      send_package(
+        CDC_FRAME_STATUS,
+        (0xBF - disc),
+        (0xFF - trackBCD),
+        0xFF,
+        0xFF,
+        playbackModeByte,
+        CDC_FRAME_STATE_PLAY,
+        CDC_FRAME_STATUS_END
+      );
+      break;
+
+    case CDC_STATE_SEEK_FORWARD:
+    case CDC_STATE_SEEK_REVERSE:
+      // Seek mode - this is a guess based on observed behavior, may need adjustment
+      send_package(
+        CDC_FRAME_STATUS,
+        (0xBF - disc),
+        (0xFF - trackBCD),
+        0xFF,
+        0xFF,
+        playbackModeByte,
+        CDC_FRAME_STATE_PLAY,
+        CDC_FRAME_STATUS_END
+      );
+      break;
+
+    default:
+      // Fallback: send idle packet
+      send_package(
+        CDC_FRAME_IDLE,
+        (0xBF - disc),
+        (0xFF - trackBCD),
+        0xFF,
+        0xFF,
+        playbackModeByte,
+        CDC_FRAME_STATE_IDLE,
+        CDC_FRAME_IDLE_END
+      );
       break;
   }
 }
@@ -545,63 +933,76 @@ void process_command(uint8_t cmd) {
 // - 10ms after final idle: allows radio to finalize initialization
 // =============================================================================
 void setup() {
-  // Initialize default playback state
+  // Initialize default state
   cd = 1;
   tr = 1;
-  mode = MODE_PLAY;
+  playback_mode = CDC_FRAME_PLAYBACK_MODE_NORMAL;
+  cdc_state = CDC_STATE_IDLE;
 
   // LED pin for status indication
   pinMode(LED_PIN, OUTPUT);
   digitalWrite(LED_PIN, HIGH);  // LED on during init
 
 #ifdef DEBUG
-  // Start serial for debugging - only needed during development
+  // Start serial for debugging
   Serial.begin(9600);
 #endif
 
   DEBUG_PRINTLN("VWCDC v1.2 starting...");
 
   // Wait for radio to power on and stabilize
-  // Some radios take a while to boot their CDC interface
   delay(1000);
 
   // Initialize SPI bus
-  // Parameters: SCK=GPIO18, MISO=GPIO19(not used), MOSI=GPIO23, SS=GPIO5(default)
-  // Note: We're using default SS pin, but it doesn't matter since we're always master
   SPI.begin(SCK, MISO, MOSI, SS);
 
-  // Send initialization sequence to radio
-  // This tells the radio we're a valid CD changer
+  // Standard VAG CDC initialization sequence
+  // All packets sent at 50ms intervals as per protocol
   
-  // Step 1: Send idle packet - "I'm here but not doing anything"
-  // Format: 0x74, 0xBE, 0xFE, 0xFF, 0xFF, 0xFF, 0x8F, 0x7C
-  digitalWrite(LED_PIN, LOW);  // LED off during SPI
-  send_package(0x74, 0xBE, 0xFE, 0xFF, 0xFF, 0xFF, 0x8F, 0x7C);
-  digitalWrite(LED_PIN, HIGH);
-  delayMicroseconds(10000);
+  // PHASE 1: Idle state - tell radio we exist 
+  DEBUG_PRINTLN("[SETUP] Phase 1: Sending idle packets (presence)");
   
-  // Step 2: Send "load disc" packet - simulates disc being inserted
-  // This may trigger the radio to show "CD1" on display
-  // Format: 0x34, 0xFF, 0xFE, 0xFE, 0xFE, 0xFF, 0xFA, 0x3C
-  send_package(0x34, 0xFF, 0xFE, 0xFE, 0xFE, 0xFF, 0xFA, 0x3C);
-  delayMicroseconds(100000);  // 100ms - wait for "disc load" to complete
-  
-  // Step 3: Back to idle
-  send_package(0x74, 0xBE, 0xFE, 0xFF, 0xFF, 0xFF, 0x8F, 0x7C);
-  delayMicroseconds(10000);
+  for(int i = 0; i < 20; i++) {
+    send_cdc_state_packet( 1, 1, CDC_FRAME_PLAYBACK_MODE_NORMAL, CDC_STATE_IDLE);
+    delayMicroseconds(50000);
+  }
 
-  DEBUG_PRINTLN("Init sequence complete");
+  // PHASE 2:  Send "load disc" packet - show which disc is "loaded" in the radio's display. 
+  DEBUG_PRINTLN("[SETUP] Phase 2: Sending load discs packets");
+  for (int i = 1; i <= cd_loaded; i++) {
+    // Announce CD1 loaded 99 tracks
+    send_cdc_state_packet(i, 99, CDC_FRAME_PLAYBACK_MODE_ANNOUNCE, CDC_STATE_ANNOUNCE_DISC);
+    delayMicroseconds(50000);
+    // Current selected disc is CD1, init-play state
+    send_cdc_state_packet(1, 1, CDC_FRAME_PLAYBACK_MODE_NORMAL, CDC_STATE_INIT_PLAY);
+    delayMicroseconds(50000);
+}
+  
+  // PHASE 3: Init Play Lead-in - radio shows CD1, Track 1, but not yet playing. This is the final step before we start sending actual play packets in the main loop. 
+  DEBUG_PRINTLN("[SETUP] Phase 3: Sending play lead-in packets");
+  cdc_state = CDC_STATE_LEAD_IN;
+  for(int i = 0; i < 10; i++) {
+    // Announce CD1 loaded 99 tracks
+    send_cdc_state_packet(1, 99, CDC_FRAME_PLAYBACK_MODE_ANNOUNCE, CDC_STATE_ANNOUNCE_DISC);
+    delayMicroseconds(50000);
+
+    // CD1 Track1 lead-in
+    send_cdc_state_packet(1, 1, CDC_FRAME_PLAYBACK_MODE_NORMAL, CDC_STATE_LEAD_IN);
+    delayMicroseconds(50000);
+  }
 
   // Initialize RMT for receiving button commands
   setup_rmt_input();
 
-  // Wait a bit more for everything to stabilize
-  delay(500);
+  // Wait for RMT task to start and stabilize
+  delay(50);
+  // Finalize initialization - now start sending normal play packets in the main loop
+  set_cdc_state(CDC_STATE_PLAY);
   
   // Now enable input processing
-  // Before this point, any spurious signals from the radio are ignored
   input_enabled = true;
-  DEBUG_PRINTLN("Input enabled");
+  digitalWrite(LED_PIN, LOW);  // LED off - ready for normal operation
+  DEBUG_PRINTLN("[SETUP] Init sequence complete");
 }
 
 // =============================================================================
@@ -627,12 +1028,13 @@ void loop() {
   // Send status packet every 50ms
   if ((millis() - prevMillis) > 50) {
     // Build status packet with current state
-    // Format: 0x34, CD^, TR^, 0xFF, 0xFF, MODE, CHECKSUM, 0x3C
-    // CD^ and TR^ are bitwise inverted (XOR with 0xFF)
-    send_package(0x34, 0xBF ^ cd, 0xFF ^ tr, 0xFF, 0xFF, mode, 0xCF, 0x3C);
+    send_cdc_state_packet(cd, tr, playback_mode, cdc_state);
     prevMillis = millis();
   }
   
+  // Update state machine timers and transitions
+  update_cdc_state();
+
   // Check for any button commands from radio
   // xQueueReceive with 0 timeout returns immediately if queue is empty
   uint8_t cmd;
@@ -640,3 +1042,4 @@ void loop() {
     process_command(cmd);
   }
 }
+
