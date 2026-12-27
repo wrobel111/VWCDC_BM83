@@ -1,9 +1,9 @@
-name: Build and Release
+name: Build and release VWCDC_BM83 firmware
 
 on:
   push:
-    branches:
-      - master
+    tags:
+      - 'fw-v*'
 
 jobs:
   build:
@@ -19,7 +19,7 @@ jobs:
         uses: actions/cache@v4.2.0
         with:
           path: ~/.platformio
-          key: ${{ runner.os }}-platformio-${{ hashFiles('platformio.ini') }}
+          key: ${{ runner.os }}-platformio-${{ hashFiles('platformio.ini', 'firmware/platformio.ini') }}
           restore-keys: |
             ${{ runner.os }}-platformio-
 
@@ -34,14 +34,10 @@ jobs:
       - name: Build firmware
         run: pio run -e az-delivery-devkit-v4
 
-      - name: Generate release tag
-        id: tag
-        run: echo "tag=v$(date +'%Y.%m.%d').${{ github.run_number }}" >> "$GITHUB_OUTPUT"
-
       - name: Create tagged release
         uses: softprops/action-gh-release@v2.2.1
         with:
-          tag_name: ${{ steps.tag.outputs.tag }}
-          name: Release ${{ steps.tag.outputs.tag }}
+          tag_name: ${{ github.ref_name }}
+          name: VWCDC_BM83 ${{ github.ref_name }}
           files: .pio/build/az-delivery-devkit-v4/firmware.bin
           generate_release_notes: true

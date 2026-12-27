@@ -1,4 +1,4 @@
-﻿Złącze;Styk;Sieć
+﻿Connector;Pin;Net
 X1;1;AUDIO_L_OUT
 X1;2;AUDIO_GND_RADIO
 X1;3;MIC_P_EXT

@@ -1,17 +1,19 @@
 // =============================================================================
-// VWCDC - ESP32 CD Changer Emulator
+// VWCDC_BM83 - ESP32 CD Changer Emulator
 // =============================================================================
 // Created: 2024-03-01
-// Last Modified: 2026-06-02
+// Last Modified: 2026-12-27
 // Created by: Daniel Kern (NullString1)
 // Modified by: Mateusz Wrobel (wrobel111)
-// Description: Emulates CD changer for VW/Audi/Skoda/Seat head units and cooperate with phone by bluetooth module.
+// Description: Emulates a CD changer for VW, Audi, Skoda and Seat head units.
+// BM83 control is pending integration.
 // Related Projects: tomaskovacik/vwcdavr, shyd/avr-raspberry-pi-vw-beta-vag-cdc-faker,
 //                   k9spud/vwcdpic
 // License: GPL-3.0
 // Version: 1.2
 // Website: https://nullstring.one
-// Repository: https://github.com/NullString1/VWCDC
+// Repository: https://github.com/wrobel111/VWCDC_BM83
+// Upstream: https://github.com/NullString1/VWCDC
 //
 // =============================================================================
 // HARDWARE CONNECTIONS
@@ -171,7 +173,7 @@
 #endif
 
 // =============================================================================
-// STATE od CDC (CD CHANGER) - used for tracking current state of the emulated CD changer
+// CDC STATE - tracks the state of the emulated CD changer
 // =============================================================================
 
 enum CdcState {
@@ -948,7 +950,7 @@ void setup() {
   Serial.begin(9600);
 #endif
 
-  DEBUG_PRINTLN("VWCDC v1.2 starting...");
+  DEBUG_PRINTLN("VWCDC_BM83 FW 1.2 starting...");
 
   // Wait for radio to power on and stabilize
   delay(1000);

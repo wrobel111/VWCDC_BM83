@@ -1,4 +1,4 @@
-(fp_lib_table (version 7) (lib (name "AudiCDC") (type "KiCad") (uri "${KIPRJMOD}/AudiCDC.pretty") (options "") (descr "AM2S-Z, SLO0630H, WROOM-32E"))
+(fp_lib_table (version 7) (lib (name "VWCDC_BM83") (type "KiCad") (uri "${KIPRJMOD}/VWCDC_BM83.pretty") (options "") (descr "AM2S-Z, SLO0630H, WROOM-32E"))
  (lib (name "Button_Switch_SMD") (type "KiCad") (uri "${KIPRJMOD}/Lib9/Button_Switch_SMD.pretty") (options "") (descr "HW 0.1 - local footprints, KiCad 9"))
  (lib (name "Capacitor_SMD") (type "KiCad") (uri "${KIPRJMOD}/Lib9/Capacitor_SMD.pretty") (options "") (descr "HW 0.1 - local footprints, KiCad 9"))
  (lib (name "Connector_Molex") (type "KiCad") (uri "${KIPRJMOD}/Lib9/Connector_Molex.pretty") (options "") (descr "HW 0.1 - local footprints, KiCad 9"))

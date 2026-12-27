@@ -1,193 +1,193 @@
-﻿Ref.;Parametry / typ;Montaż;1 PCB;5 PCB;LCSC;MPN;Producent;Footprint KiCad;Arkusz;Na schemacie;Uwagi
-C1;47 µF / 35 V Al;JLCPCB;1;5;C2163644;UCZ1V470MCL6GS;Nichicon;Capacitor_SMD:CP_Elec_6.3x7.7;1. Zasilanie i pomiar napięć;47u/35V;
-C2;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;1. Zasilanie i pomiar napięć;100n/50V;
-C3;10 µF / 50 V X7R;JLCPCB;1;5;C89632;CL31B106KBHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;1. Zasilanie i pomiar napięć;10u/50V;
-C4;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;1. Zasilanie i pomiar napięć;100n/50V;
-C5;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;1. Zasilanie i pomiar napięć;100n;
-C6;22 µF / 10 V X7R;JLCPCB;1;5;C87996;CL31B226KPHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;1. Zasilanie i pomiar napięć;22u/10V;
-C7;22 µF / 10 V X7R;JLCPCB;1;5;C87996;CL31B226KPHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;1. Zasilanie i pomiar napięć;22u/10V;
-C8;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;1. Zasilanie i pomiar napięć;1u;
-C9;10 µF / 6,3 V X7R;JLCPCB;1;5;C3039698;CL10B106MQ8NRNC;Samsung;Capacitor_SMD:C_0603_1608Metric;1. Zasilanie i pomiar napięć;10u;
-C11;10 µF / 6,3 V X7R;JLCPCB;1;5;C3039698;CL10B106MQ8NRNC;Samsung;Capacitor_SMD:C_0603_1608Metric;2. ESP32 i programowanie;10u;
-C12;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;2. ESP32 i programowanie;100n;
-C13;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;2. ESP32 i programowanie;1u;
-C14;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;3. Złącza, CDC, Rem-C i TEL-MUTE;100n;
-C15;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;3. Złącza, CDC, Rem-C i TEL-MUTE;100n;
-C16;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;3. Złącza, CDC, Rem-C i TEL-MUTE;100n;
-C22;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;4. TWAI i transceiver TJA1055T;100n;
-C23;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;4. TWAI i transceiver TJA1055T;100n/50V;
-C24;4,7 µF / 16 V X7R;JLCPCB;1;5;C389010;GRM188Z71C475KE21D;Murata Electronics;Capacitor_SMD:C_0603_1608Metric;5. Izolacja zasilania i sygnałów;4.7u/16V;
-C25;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;5. Izolacja zasilania i sygnałów;1u/50V;
-C26;10 µF / 50 V X7R;JLCPCB;1;5;C89632;CL31B106KBHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;5. Izolacja zasilania i sygnałów;10u/50V;
-C27;10 µF / 50 V X7R;JLCPCB;1;5;C89632;CL31B106KBHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;5. Izolacja zasilania i sygnałów;10u/50V;
-C28;10 µF / 50 V X7R;JLCPCB;1;5;C89632;CL31B106KBHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;5. Izolacja zasilania i sygnałów;10u/50V;
-C29;10 µF / 50 V X7R;JLCPCB;1;5;C89632;CL31B106KBHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;5. Izolacja zasilania i sygnałów;10u/50V;
-C30;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;5. Izolacja zasilania i sygnałów;100n;
-C31;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;5. Izolacja zasilania i sygnałów;100n;
-C32;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;5. Izolacja zasilania i sygnałów;100n;
-C33;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;5. Izolacja zasilania i sygnałów;100n;
-C35;10 µF / 6,3 V X7R;JLCPCB;1;5;C3039698;CL10B106MQ8NRNC;Samsung;Capacitor_SMD:C_0603_1608Metric;6. Wyjścia audio CDC i TEL;10u;
-C36;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;6. Wyjścia audio CDC i TEL;100n;
-C37;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;6. Wyjścia audio CDC i TEL;1u;
-C38;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;6. Wyjścia audio CDC i TEL;1u;
-C39;330 pF / 50 V C0G;JLCPCB;1;5;C1664;CL10C331JB8NNNC;Samsung Electro-Mechanics;Capacitor_SMD:C_0603_1608Metric;6. Wyjścia audio CDC i TEL;330p;
-C40;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;6. Wyjścia audio CDC i TEL;1u;
-C41;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;6. Wyjścia audio CDC i TEL;1u;
-C42;330 pF / 50 V C0G;JLCPCB;1;5;C1664;CL10C331JB8NNNC;Samsung Electro-Mechanics;Capacitor_SMD:C_0603_1608Metric;6. Wyjścia audio CDC i TEL;330p;
-C43;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;6. Wyjścia audio CDC i TEL;100n;
-C44;10 µF / 50 V X7R;JLCPCB;1;5;C89632;CL31B106KBHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;6. Wyjścia audio CDC i TEL;10u;
-C45;10 µF / 50 V X7R;JLCPCB;1;5;C89632;CL31B106KBHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;6. Wyjścia audio CDC i TEL;10u;
-C46;10 µF / 50 V X7R;JLCPCB;1;5;C89632;CL31B106KBHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;6. Wyjścia audio CDC i TEL;10u;
-C47;10 µF / 6,3 V X7R;JLCPCB;1;5;C3039698;CL10B106MQ8NRNC;Samsung;Capacitor_SMD:C_0603_1608Metric;6. Wyjścia audio CDC i TEL;10u;
-C48;2.2n Y2 (DNP);DNP;0;0;;;;Capacitor_SMD:C_1812_4532Metric;5. Izolacja zasilania i sygnałów;2.2n Y2 (DNP);Opcja EMC, nie montować.
-C49;47 µF / 35 V Al;JLCPCB;1;5;C2163644;UCZ1V470MCL6GS;Nichicon;Capacitor_SMD:CP_Elec_6.3x7.7;7. Mikrofon Audi i wejście MIC1;47u/35V;
-C50;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;100n;
-C51;100n MKS;Do doboru;1;5;;;;Capacitor_SMD:C_1210_3225Metric;7. Mikrofon Audi i wejście MIC1;100n MKS;Pozycja wymagana. MKS 1210, kod i model do potwierdzenia przed zamówieniem.
-C52;10 nF / 50 V X7R;JLCPCB;1;5;C57112;0603B103K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;10n;
-C53;150 pF / 50 V C0G;JLCPCB;1;5;C1645;0603CG151J500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;150p;
-C54;10 µF / 6,3 V X7R;JLCPCB;1;5;C3039698;CL10B106MQ8NRNC;Samsung;Capacitor_SMD:C_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;10u;
-C55;10 nF / 50 V X7R;JLCPCB;1;5;C57112;0603B103K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;10n;
-C56;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;100n;
-C57;10 µF / 6,3 V X7R;JLCPCB;1;5;C3039698;CL10B106MQ8NRNC;Samsung;Capacitor_SMD:C_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;10u;
-C58;4,7 µF / 16 V X7R;JLCPCB;1;5;C389010;GRM188Z71C475KE21D;Murata Electronics;Capacitor_SMD:C_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;4.7u/16V;
-C59;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;6. Wyjścia audio CDC i TEL;100n;
-C60;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;1u;
-C61;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;1u/25V;
-C62;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;1u;
-C63;10 µF / 6,3 V X7R;JLCPCB;1;5;C3039698;CL10B106MQ8NRNC;Samsung;Capacitor_SMD:C_0603_1608Metric;8. BM83 i port serwisowy USB;10u;
-C64;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;8. BM83 i port serwisowy USB;1u/10V;
-C66;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;5. Izolacja zasilania i sygnałów;100n/25V;
-D1;BZX84C12;JLCPCB;1;5;C19077471;BZX84C12;hongjiacheng;Package_TO_SOT_SMD:SOT-23;1. Zasilanie i pomiar napięć;BZX84C12;
-D2;SMBJ24CA;JLCPCB;1;5;C19077579;SMBJ24CA;hongjiacheng;Diode_SMD:D_SMB;1. Zasilanie i pomiar napięć;SMBJ24CA;
-D3;BZX84C3V3;JLCPCB;1;5;C19077467;BZX84C3V3;hongjiacheng;Package_TO_SOT_SMD:SOT-23;1. Zasilanie i pomiar napięć;BZX84C3V3;
-D4;LED zielona;JLCPCB;1;5;C2297;KT-0805G;Hubei KENTO Elec;LED_SMD:LED_0805_2012Metric;2. ESP32 i programowanie;LED zielona;
-D5;ESD3Z6V0;JLCPCB;1;5;C21714172;ESD3Z6V0;CBI;Diode_SMD:D_SOD-323;3. Złącza, CDC, Rem-C i TEL-MUTE;ESD3Z6V0;
-D6;ESD3Z6V0;JLCPCB;1;5;C21714172;ESD3Z6V0;CBI;Diode_SMD:D_SOD-323;3. Złącza, CDC, Rem-C i TEL-MUTE;ESD3Z6V0;
-D7;ESD3Z6V0;JLCPCB;1;5;C21714172;ESD3Z6V0;CBI;Diode_SMD:D_SOD-323;3. Złącza, CDC, Rem-C i TEL-MUTE;ESD3Z6V0;
-D8;ESD3Z6V0;JLCPCB;1;5;C21714172;ESD3Z6V0;CBI;Diode_SMD:D_SOD-323;3. Złącza, CDC, Rem-C i TEL-MUTE;ESD3Z6V0;Zweryfikować napięcie na X2.3.
-D9;ESD3Z6V0;JLCPCB;1;5;C21714172;ESD3Z6V0;CBI;Diode_SMD:D_SOD-323;3. Złącza, CDC, Rem-C i TEL-MUTE;ESD3Z6V0;
-D10;ESD3Z6V0;JLCPCB;1;5;C21714172;ESD3Z6V0;CBI;Diode_SMD:D_SOD-323;3. Złącza, CDC, Rem-C i TEL-MUTE;ESD3Z6V0;
-D11;PESD1CAN;JLCPCB;1;5;C15771;PESD1CAN,215;Nexperia;Package_TO_SOT_SMD:SOT-23;4. TWAI i transceiver TJA1055T;PESD1CAN;
-D13;USBLC6-2SC6;JLCPCB;1;5;C7519;USBLC6-2SC6;STMicroelectronics;Package_TO_SOT_SMD:SOT-23-6;8. BM83 i port serwisowy USB;USBLC6-2SC6;VBUS na pinie 5, masa izolowana na pinie 2.
-D15;BZX84C12;JLCPCB;1;5;C19077471;BZX84C12;hongjiacheng;Package_TO_SOT_SMD:SOT-23;1. Zasilanie i pomiar napięć;BZX84-C12;
-D16;BAV99;JLCPCB;1;5;C2500;BAV99,215;Nexperia;Package_TO_SOT_SMD:SOT-23;3. Złącza, CDC, Rem-C i TEL-MUTE;BAV99;
-F1;500mA;JLCPCB;1;5;C20616702;1206L050/36NR;LUTE;Fuse:Fuse_1206_3216Metric;1. Zasilanie i pomiar napięć;500mA;
-FB1;600 Ω @ 100 MHz, 0,5 A;JLCPCB;1;5;C1017;GZ2012D601TF;Sunlord;Inductor_SMD:L_0805_2012Metric;5. Izolacja zasilania i sygnałów;600R@100MHz;
-J1;UART 3V3;Ręcznie THT;1;5;C2937625;PZ254V-11-03P;XFCN;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;2. ESP32 i programowanie;UART 3V3;
-J2;USB SMD 2.54 mm;Pola PCB;0;0;;;;AudiCDC:USB_4Pads_P2.54mm;8. BM83 i port serwisowy USB;USB SMD 2.54 mm;Cztery pola pod przewód USB, bez pasty.
-J4;UART 3V3;Ręcznie THT;1;5;C2937625;PZ254V-11-03P;XFCN;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;8. BM83 i port serwisowy USB;UART 3V3;
-JP2;1–2 RX  /  2–3 obejście;Pola PCB;0;0;;;;Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm;3. Złącza, CDC, Rem-C i TEL-MUTE;1–2 RX  /  2–3 obejście;
-JP3;OEM: zwarty;Pola PCB;0;0;;;;Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm;7. Mikrofon Audi i wejście MIC1;OEM: zwarty;
-JP4;MIC: 1-2 OEM / 2-3 elektret;Pola PCB;0;0;;;;Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm;7. Mikrofon Audi i wejście MIC1;MIC: 1-2 OEM / 2-3 elektret;
-JP5;bias elektretu;Pola PCB;0;0;;;;Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm;7. Mikrofon Audi i wejście MIC1;bias elektretu;
-JP6;TEST;Pola PCB;0;0;;;;Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm;8. BM83 i port serwisowy USB;TEST;TEST. Zewrzyj do programowania BM83 przez UART.
-JP7;BAT;Pola PCB;0;0;;;;Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm;8. BM83 i port serwisowy USB;BAT;BAT. W trybie pracy zewrzyj ręcznie cyną. Bez mostka miedzianego.
-JP8;ISO EN;Pola PCB;0;0;;;;Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm;8. BM83 i port serwisowy USB;ISO EN;ISO EN. Zewrzyj na czas serwisu BM83.
-L1;6,8 µH;JLCPCB;1;5;C207841;SLO0630H6R8MTT;Sunltech;AudiCDC:L_Sunltech_SLO0630H;1. Zasilanie i pomiar napięć;6.8uH;Własny footprint z dokumentacji SLO0630H Rev.03.
-PS1;AM2S-0512SZ;Ręcznie;1;5;;AM2S-0512SZ;Aimtec;AudiCDC:AM2S-Z_SIP4;5. Izolacja zasilania i sygnałów;AM2S-0512SZ;Osobny zakup. Sprawdzić wysokość modułu i orientację SIP-4.
-Q1;SQ2361CES;JLCPCB;1;5;C24287833;SQ2361CES-T1-GE3;Vishay Intertech;Package_TO_SOT_SMD:SOT-23;1. Zasilanie i pomiar napięć;SQ2361CES;
-Q2;BSS138;JLCPCB;1;5;C7420339;BSS138;hongjiacheng;Package_TO_SOT_SMD:SOT-23;3. Złącza, CDC, Rem-C i TEL-MUTE;BSS138;
-Q3;BSS138;JLCPCB;1;5;C7420339;BSS138;hongjiacheng;Package_TO_SOT_SMD:SOT-23;3. Złącza, CDC, Rem-C i TEL-MUTE;BSS138;
-Q4;BSS138;JLCPCB;1;5;C7420339;BSS138;hongjiacheng;Package_TO_SOT_SMD:SOT-23;8. BM83 i port serwisowy USB;BSS138;
-Q5;BSS138;JLCPCB;1;5;C7420339;BSS138;hongjiacheng;Package_TO_SOT_SMD:SOT-23;1. Zasilanie i pomiar napięć;BSS138;
-Q6;BSS138;JLCPCB;1;5;C7420339;BSS138;hongjiacheng;Package_TO_SOT_SMD:SOT-23;1. Zasilanie i pomiar napięć;BSS138;
-R1;100 kΩ;JLCPCB;1;5;C25803;0603WAF1003T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Zasilanie i pomiar napięć;100k;
-R2;100 kΩ;JLCPCB;1;5;C25803;0603WAF1003T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Zasilanie i pomiar napięć;100k;
-R3;22 kΩ;JLCPCB;1;5;C31850;0603WAF2202T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Zasilanie i pomiar napięć;22k;
-R4;47 kΩ;JLCPCB;1;5;C25819;0603WAF4702T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Zasilanie i pomiar napięć;47k;
-R5;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Zasilanie i pomiar napięć;10k;
-R8;47 kΩ;JLCPCB;1;5;C25819;0603WAF4702T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Zasilanie i pomiar napięć;47k;
-R9;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Zasilanie i pomiar napięć;10k;
-R10;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;2. ESP32 i programowanie;10k;
-R11;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;2. ESP32 i programowanie;10k;
-R12;1 kΩ;JLCPCB;1;5;C21190;0603WAF1001T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;2. ESP32 i programowanie;1k;
-R13;100Ω;JLCPCB;1;5;C22775;0603WAF1000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Złącza, CDC, Rem-C i TEL-MUTE;100;
-R14;100Ω;JLCPCB;1;5;C22775;0603WAF1000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Złącza, CDC, Rem-C i TEL-MUTE;100;
-R15;1 kΩ;JLCPCB;1;5;C21190;0603WAF1001T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Złącza, CDC, Rem-C i TEL-MUTE;1k;
-R16;22 kΩ;JLCPCB;1;5;C31850;0603WAF2202T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Złącza, CDC, Rem-C i TEL-MUTE;22k;
-R17;47 kΩ;JLCPCB;1;5;C25819;0603WAF4702T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Złącza, CDC, Rem-C i TEL-MUTE;47k;
-R18;1 kΩ;JLCPCB;1;5;C21190;0603WAF1001T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Złącza, CDC, Rem-C i TEL-MUTE;1k;
-R19;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Złącza, CDC, Rem-C i TEL-MUTE;10k;
-R20;100Ω;JLCPCB;1;5;C22775;0603WAF1000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Złącza, CDC, Rem-C i TEL-MUTE;100;
-R21;1 kΩ;JLCPCB;1;5;C21190;0603WAF1001T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Złącza, CDC, Rem-C i TEL-MUTE;1k;
-R22;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Złącza, CDC, Rem-C i TEL-MUTE;10k;
-R23;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;4. TWAI i transceiver TJA1055T;10k;
-R24;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;4. TWAI i transceiver TJA1055T;10k;
-R25;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;4. TWAI i transceiver TJA1055T;10k;
-R26;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;4. TWAI i transceiver TJA1055T;10k;
-R27;5,6 kΩ;JLCPCB;1;5;C23189;0603WAF5601T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;4. TWAI i transceiver TJA1055T;5.6k;
-R28;5,6 kΩ;JLCPCB;1;5;C23189;0603WAF5601T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;4. TWAI i transceiver TJA1055T;5.6k;
-R29;200Ω;JLCPCB;1;5;C8218;0603WAF2000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Izolacja zasilania i sygnałów;200;
-R30;1 kΩ;JLCPCB;1;5;C21190;0603WAF1001T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Izolacja zasilania i sygnałów;1k;
-R32;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;10k;
-R33;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;10k;
-R34;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;10k;
-R35;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;10k;
-R36;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;10k;
-R37;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;10k;
-R38;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;10k;
-R39;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;10k;
-R40;100Ω;JLCPCB;1;5;C22775;0603WAF1000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;100;
-R41;47 kΩ;JLCPCB;1;5;C25819;0603WAF4702T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;47k;
-R42;100Ω;JLCPCB;1;5;C22775;0603WAF1000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;100;
-R43;47 kΩ;JLCPCB;1;5;C25819;0603WAF4702T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;47k;
-R44;100Ω;JLCPCB;1;5;C22775;0603WAF1000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;100;
-R45;47 kΩ;JLCPCB;1;5;C25819;0603WAF4702T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;47k;
-R46;100Ω;JLCPCB;1;5;C22775;0603WAF1000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;100;
-R47;0 Ω;JLCPCB;1;5;C21189;0603WAF0000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;0 (JP_AG);Połączenie AGND_ISO z AUDIO_GND_RADIO.
-R48;22 kΩ;JLCPCB;1;5;C31850;0603WAF2202T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;22k;
-R49;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. Wyjścia audio CDC i TEL;10k;
-R50;1M (DNP);DNP;0;0;;;;Resistor_SMD:R_0603_1608Metric;5. Izolacja zasilania i sygnałów;1M (DNP);Opcja EMC, nie montować.
-R51;470 Ω / 0,25 W;JLCPCB;1;5;C2074257;ESR03EZPF4700;ROHM Semicon;Resistor_SMD:R_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;470;
-R52;200Ω;JLCPCB;1;5;C8218;0603WAF2000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;200;
-R53;10Ω;JLCPCB;1;5;C22859;0603WAF100JT5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;10;
-R54;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;10k;
-R55;22 kΩ;JLCPCB;1;5;C31850;0603WAF2202T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;22k;
-R56;0 Ω;JLCPCB;1;5;C21189;0603WAF0000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;0;U16B jako wtórnik.
-R57;30 kΩ;JLCPCB;1;5;C22984;0603WAF3002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;30k;
-R58;2,2 kΩ;JLCPCB;1;5;C4190;0603WAF2201T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;2.2k;
-R59;100 kΩ;JLCPCB;1;5;C25803;0603WAF1003T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;100k;
-R60;100 kΩ;JLCPCB;1;5;C25803;0603WAF1003T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;100k;
-R61;2,2 kΩ;JLCPCB;1;5;C4190;0603WAF2201T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;2.2k;
-R62;18 kΩ;JLCPCB;1;5;C25810;0603WAF1802T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;18k;
-R63;2,2 kΩ;JLCPCB;1;5;C4190;0603WAF2201T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Mikrofon Audi i wejście MIC1;2.2k;
-R64;4,7 kΩ;JLCPCB;1;5;C23162;0603WAF4701T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Izolacja zasilania i sygnałów;4.7k;
-R65;4,7 kΩ;JLCPCB;1;5;C23162;0603WAF4701T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Izolacja zasilania i sygnałów;4.7k;
-R66;4,7 kΩ;JLCPCB;1;5;C23162;0603WAF4701T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Izolacja zasilania i sygnałów;4.7k;
-R67;4,7 kΩ;JLCPCB;1;5;C23162;0603WAF4701T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Izolacja zasilania i sygnałów;4.7k;
-R69;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;8. BM83 i port serwisowy USB;10k;
-R70;100 kΩ;JLCPCB;1;5;C25803;0603WAF1003T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;8. BM83 i port serwisowy USB;100k;
-R71;3,3 kΩ / 0,25 W;JLCPCB;1;5;C4098385;RCS06033K30FKEA;Vishay Intertech;Resistor_SMD:R_0603_1608Metric;1. Zasilanie i pomiar napięć;3.3k;
-R72;4,7 kΩ;JLCPCB;1;5;C23162;0603WAF4701T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Zasilanie i pomiar napięć;4.7k;
-R73;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Zasilanie i pomiar napięć;10k;
-R74;100Ω;JLCPCB;1;5;C22775;0603WAF1000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Zasilanie i pomiar napięć;100;
-R75;4,7 kΩ;JLCPCB;1;5;C23162;0603WAF4701T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Izolacja zasilania i sygnałów;4.7k;
-R76;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Izolacja zasilania i sygnałów;10k;
-R77;18 kΩ;JLCPCB;1;5;C25810;0603WAF1802T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Zasilanie i pomiar napięć;18k;Równolegle do R5.
-R78;2,2 kΩ;JLCPCB;1;5;C4190;0603WAF2201T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Izolacja zasilania i sygnałów;2.2k;Równolegle do R29.
-R79;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Izolacja zasilania i sygnałów;10k;Podciąga EN2 układu U10 do +3V3_BT.
-SW1;RESET;Ręcznie;1;5;C2886898;TL3342F160QG;E-Switch;Button_Switch_SMD:SW_SPST_TL3342;2. ESP32 i programowanie;RESET;
-SW2;BOOT;Ręcznie;1;5;C2886898;TL3342F160QG;E-Switch;Button_Switch_SMD:SW_SPST_TL3342;2. ESP32 i programowanie;BOOT;
-SW3;RESET BT;Ręcznie;1;5;C2886898;TL3342F160QG;E-Switch;Button_Switch_SMD:SW_SPST_TL3342;8. BM83 i port serwisowy USB;RESET BT;
-TP1;TestPoint;Pola PCB;0;0;;;;TestPoint:TestPoint_Pad_D1.5mm;7. Mikrofon Audi i wejście MIC1;TestPoint;
-TP2;TestPoint;Pola PCB;0;0;;;;TestPoint:TestPoint_Pad_D1.5mm;7. Mikrofon Audi i wejście MIC1;TestPoint;
-TP3;TestPoint;Pola PCB;0;0;;;;TestPoint:TestPoint_Pad_D1.5mm;7. Mikrofon Audi i wejście MIC1;TestPoint;
-TP4;TP_VBAT;Pola PCB;0;0;;;;TestPoint:TestPoint_Pad_D1.5mm;1. Zasilanie i pomiar napięć;TP_VBAT;
-U1;LMR51430;JLCPCB;1;5;C5185863;LMR51430XDDCR;Texas Instruments;Package_TO_SOT_SMD:SOT-23-6;1. Zasilanie i pomiar napięć;LMR51430;
-U2;AP2112K-3.3;JLCPCB;1;5;C51118;AP2112K-3.3TRG1;Diodes Incorporated;Package_TO_SOT_SMD:SOT-23-5;1. Zasilanie i pomiar napięć;AP2112K-3.3;
-U3;ESP32-WROOM-32E-N8;Ręcznie;1;5;C701342;ESP32-WROOM-32E-N8;Espressif Systems;AudiCDC:ESP32-WROOM-32E_Edge;2. ESP32 i programowanie;ESP32-WROOM-32E-N8;Ręcznie, 8 MB na OTA. Sprawdzić dostęp do pól i obrys anteny.
-U4;SN74AHCT541PWR;JLCPCB;1;5;C50989;SN74AHCT541PWR;Texas Instruments;Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm;3. Złącza, CDC, Rem-C i TEL-MUTE;SN74AHCT541PWR;Pięć torów, w tym CAN TX.
-U5;SN74LVC125A;JLCPCB;1;5;C7661;SN74LVC125ADR;Texas Instruments;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;3. Złącza, CDC, Rem-C i TEL-MUTE;SN74LVC125A;
-U7;SN74LVC1G17;Ręcznie;1;5;C7836;SN74LVC1G17DBVR;Texas Instruments;Package_TO_SOT_SMD:SOT-23-5;3. Złącza, CDC, Rem-C i TEL-MUTE;SN74LVC1G17;Zachować wejście Schmitta. Sprawdzić dostępność przed zakupem.
-U8;TJA1055T/CM,118;Z zapasu;1;5;C2671670;TJA1055T/CM,118;NXP Semicon;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;4. TWAI i transceiver TJA1055T;TJA1055T/CM,118;Z własnego zapasu. Nie zamawiać.
-U9;LM317LBDR2G;JLCPCB;1;5;C274645;LM317LBDR2G;onsemi;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;5. Izolacja zasilania i sygnałów;LM317LBDR2G;
-U10;ISO7241CDWR;JLCPCB;1;5;C133245;ISO7241CDWR;Texas Instruments;Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm;5. Izolacja zasilania i sygnałów;ISO7241CDWR;
-U11;ISO7241CDWR;JLCPCB;1;5;C133245;ISO7241CDWR;Texas Instruments;Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm;5. Izolacja zasilania i sygnałów;ISO7241CDWR;
-U12;AP2112K-3.3;JLCPCB;1;5;C51118;AP2112K-3.3TRG1;Diodes Incorporated;Package_TO_SOT_SMD:SOT-23-5;6. Wyjścia audio CDC i TEL;AP2112K-3.3;Wspólny model z U2. Pin 4 bez połączenia.
-U13;BM83SM1-00AA;Ręcznie;1;5;C1558669;BM83SM1-00AA;Microchip Tech;RF_Module:Microchip_BM83;8. BM83 i port serwisowy USB;BM83SM1-00AA;Sprawdzić wersję firmware oraz montaż pól spodnich przed lutowaniem.
-U14;OPA1678;JLCPCB;1;5;C192421;OPA1678IDR;Texas Instruments;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;6. Wyjścia audio CDC i TEL;OPA1678;
-U15;TMUX1133PWR;JLCPCB;1;5;C1849385;TMUX1133PWR;Texas Instruments;Package_SO:TSSOP-16_4.4x5mm_P0.65mm;6. Wyjścia audio CDC i TEL;TMUX1133PWR;
-U16;OPA1678;JLCPCB;1;5;C192421;OPA1678IDR;Texas Instruments;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;7. Mikrofon Audi i wejście MIC1;OPA1678;
-U17;L78M05ABDT-TR;JLCPCB;1;5;C58069;L78M05ABDT-TR;STMicroelectronics;Package_TO_SOT_SMD:TO-252-2;5. Izolacja zasilania i sygnałów;L78M05ABDT-TR;
-X1;Micro-Fit 16p;Ręcznie THT;1;5;C277731;430451600;MOLEX;Connector_Molex:Molex_Micro-Fit_3.0_43045-1600_2x08_P3.00mm_Horizontal;3. Złącza, CDC, Rem-C i TEL-MUTE;Micro-Fit 16p;
-X2;Micro-Fit 4p;Ręcznie THT;1;5;C122413;430450400;MOLEX;Connector_Molex:Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal;3. Złącza, CDC, Rem-C i TEL-MUTE;Micro-Fit 4p;
+﻿Ref.;Specification / type;Assembly;1 PCB;5 PCBs;LCSC;MPN;Manufacturer;KiCad footprint;Sheet;Schematic value;Notes
+C1;47 µF / 35 V Al;JLCPCB;1;5;C2163644;UCZ1V470MCL6GS;Nichicon;Capacitor_SMD:CP_Elec_6.3x7.7;1. Power and voltage sensing;47u/35V;
+C2;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;1. Power and voltage sensing;100n/50V;
+C3;10 µF / 50 V X7R;JLCPCB;1;5;C89632;CL31B106KBHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;1. Power and voltage sensing;10u/50V;
+C4;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;1. Power and voltage sensing;100n/50V;
+C5;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;1. Power and voltage sensing;100n;
+C6;22 µF / 10 V X7R;JLCPCB;1;5;C87996;CL31B226KPHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;1. Power and voltage sensing;22u/10V;
+C7;22 µF / 10 V X7R;JLCPCB;1;5;C87996;CL31B226KPHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;1. Power and voltage sensing;22u/10V;
+C8;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;1. Power and voltage sensing;1u;
+C9;10 µF / 6.3 V X7R;JLCPCB;1;5;C3039698;CL10B106MQ8NRNC;Samsung;Capacitor_SMD:C_0603_1608Metric;1. Power and voltage sensing;10u;
+C11;10 µF / 6.3 V X7R;JLCPCB;1;5;C3039698;CL10B106MQ8NRNC;Samsung;Capacitor_SMD:C_0603_1608Metric;2. ESP32 and programming;10u;
+C12;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;2. ESP32 and programming;100n;
+C13;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;2. ESP32 and programming;1u;
+C14;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;3. Connectors, CDC, Rem-C and TEL-MUTE;100n;
+C15;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;3. Connectors, CDC, Rem-C and TEL-MUTE;100n;
+C16;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;3. Connectors, CDC, Rem-C and TEL-MUTE;100n;
+C22;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;4. TWAI and TJA1055T transceiver;100n;
+C23;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;4. TWAI and TJA1055T transceiver;100n/50V;
+C24;4.7 µF / 16 V X7R;JLCPCB;1;5;C389010;GRM188Z71C475KE21D;Murata Electronics;Capacitor_SMD:C_0603_1608Metric;5. Power and signal isolation;4.7u/16V;
+C25;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;5. Power and signal isolation;1u/50V;
+C26;10 µF / 50 V X7R;JLCPCB;1;5;C89632;CL31B106KBHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;5. Power and signal isolation;10u/50V;
+C27;10 µF / 50 V X7R;JLCPCB;1;5;C89632;CL31B106KBHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;5. Power and signal isolation;10u/50V;
+C28;10 µF / 50 V X7R;JLCPCB;1;5;C89632;CL31B106KBHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;5. Power and signal isolation;10u/50V;
+C29;10 µF / 50 V X7R;JLCPCB;1;5;C89632;CL31B106KBHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;5. Power and signal isolation;10u/50V;
+C30;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;5. Power and signal isolation;100n;
+C31;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;5. Power and signal isolation;100n;
+C32;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;5. Power and signal isolation;100n;
+C33;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;5. Power and signal isolation;100n;
+C35;10 µF / 6.3 V X7R;JLCPCB;1;5;C3039698;CL10B106MQ8NRNC;Samsung;Capacitor_SMD:C_0603_1608Metric;6. CDC and TEL audio outputs;10u;
+C36;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;6. CDC and TEL audio outputs;100n;
+C37;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;6. CDC and TEL audio outputs;1u;
+C38;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;6. CDC and TEL audio outputs;1u;
+C39;330 pF / 50 V C0G;JLCPCB;1;5;C1664;CL10C331JB8NNNC;Samsung Electro-Mechanics;Capacitor_SMD:C_0603_1608Metric;6. CDC and TEL audio outputs;330p;
+C40;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;6. CDC and TEL audio outputs;1u;
+C41;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;6. CDC and TEL audio outputs;1u;
+C42;330 pF / 50 V C0G;JLCPCB;1;5;C1664;CL10C331JB8NNNC;Samsung Electro-Mechanics;Capacitor_SMD:C_0603_1608Metric;6. CDC and TEL audio outputs;330p;
+C43;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;6. CDC and TEL audio outputs;100n;
+C44;10 µF / 50 V X7R;JLCPCB;1;5;C89632;CL31B106KBHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;6. CDC and TEL audio outputs;10u;
+C45;10 µF / 50 V X7R;JLCPCB;1;5;C89632;CL31B106KBHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;6. CDC and TEL audio outputs;10u;
+C46;10 µF / 50 V X7R;JLCPCB;1;5;C89632;CL31B106KBHNNNE;Samsung;Capacitor_SMD:C_1206_3216Metric;6. CDC and TEL audio outputs;10u;
+C47;10 µF / 6.3 V X7R;JLCPCB;1;5;C3039698;CL10B106MQ8NRNC;Samsung;Capacitor_SMD:C_0603_1608Metric;6. CDC and TEL audio outputs;10u;
+C48;2.2n Y2 (DNP);DNP;0;0;;;;Capacitor_SMD:C_1812_4532Metric;5. Power and signal isolation;2.2n Y2 (DNP);Optional EMC link. Do not fit.
+C49;47 µF / 35 V Al;JLCPCB;1;5;C2163644;UCZ1V470MCL6GS;Nichicon;Capacitor_SMD:CP_Elec_6.3x7.7;7. Audi microphone and MIC1 input;47u/35V;
+C50;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;7. Audi microphone and MIC1 input;100n;
+C51;100n MKS;Select part;1;5;;;;Capacitor_SMD:C_1210_3225Metric;7. Audi microphone and MIC1 input;100n MKS;Required. Confirm MKS 1210 part number and order code before purchase.
+C52;10 nF / 50 V X7R;JLCPCB;1;5;C57112;0603B103K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;7. Audi microphone and MIC1 input;10n;
+C53;150 pF / 50 V C0G;JLCPCB;1;5;C1645;0603CG151J500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;7. Audi microphone and MIC1 input;150p;
+C54;10 µF / 6.3 V X7R;JLCPCB;1;5;C3039698;CL10B106MQ8NRNC;Samsung;Capacitor_SMD:C_0603_1608Metric;7. Audi microphone and MIC1 input;10u;
+C55;10 nF / 50 V X7R;JLCPCB;1;5;C57112;0603B103K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;7. Audi microphone and MIC1 input;10n;
+C56;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;7. Audi microphone and MIC1 input;100n;
+C57;10 µF / 6.3 V X7R;JLCPCB;1;5;C3039698;CL10B106MQ8NRNC;Samsung;Capacitor_SMD:C_0603_1608Metric;7. Audi microphone and MIC1 input;10u;
+C58;4.7 µF / 16 V X7R;JLCPCB;1;5;C389010;GRM188Z71C475KE21D;Murata Electronics;Capacitor_SMD:C_0603_1608Metric;7. Audi microphone and MIC1 input;4.7u/16V;
+C59;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;6. CDC and TEL audio outputs;100n;
+C60;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;7. Audi microphone and MIC1 input;1u;
+C61;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;7. Audi microphone and MIC1 input;1u/25V;
+C62;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;7. Audi microphone and MIC1 input;1u;
+C63;10 µF / 6.3 V X7R;JLCPCB;1;5;C3039698;CL10B106MQ8NRNC;Samsung;Capacitor_SMD:C_0603_1608Metric;8. BM83 and USB service port;10u;
+C64;1 µF / 50 V X7R;JLCPCB;1;5;C90540;0603B105K500NT;FH (Guangdong Fenghua Advanced Tech);Capacitor_SMD:C_0603_1608Metric;8. BM83 and USB service port;1u/10V;
+C66;100 nF / 50 V X7R;JLCPCB;1;5;C14663;CC0603KRX7R9BB104;YAGEO;Capacitor_SMD:C_0603_1608Metric;5. Power and signal isolation;100n/25V;
+D1;BZX84C12;JLCPCB;1;5;C19077471;BZX84C12;hongjiacheng;Package_TO_SOT_SMD:SOT-23;1. Power and voltage sensing;BZX84C12;
+D2;SMBJ24CA;JLCPCB;1;5;C19077579;SMBJ24CA;hongjiacheng;Diode_SMD:D_SMB;1. Power and voltage sensing;SMBJ24CA;
+D3;BZX84C3V3;JLCPCB;1;5;C19077467;BZX84C3V3;hongjiacheng;Package_TO_SOT_SMD:SOT-23;1. Power and voltage sensing;BZX84C3V3;
+D4;Green LED;JLCPCB;1;5;C2297;KT-0805G;Hubei KENTO Elec;LED_SMD:LED_0805_2012Metric;2. ESP32 and programming;Green LED;
+D5;ESD3Z6V0;JLCPCB;1;5;C21714172;ESD3Z6V0;CBI;Diode_SMD:D_SOD-323;3. Connectors, CDC, Rem-C and TEL-MUTE;ESD3Z6V0;
+D6;ESD3Z6V0;JLCPCB;1;5;C21714172;ESD3Z6V0;CBI;Diode_SMD:D_SOD-323;3. Connectors, CDC, Rem-C and TEL-MUTE;ESD3Z6V0;
+D7;ESD3Z6V0;JLCPCB;1;5;C21714172;ESD3Z6V0;CBI;Diode_SMD:D_SOD-323;3. Connectors, CDC, Rem-C and TEL-MUTE;ESD3Z6V0;
+D8;ESD3Z6V0;JLCPCB;1;5;C21714172;ESD3Z6V0;CBI;Diode_SMD:D_SOD-323;3. Connectors, CDC, Rem-C and TEL-MUTE;ESD3Z6V0;Verify voltage at X2.3.
+D9;ESD3Z6V0;JLCPCB;1;5;C21714172;ESD3Z6V0;CBI;Diode_SMD:D_SOD-323;3. Connectors, CDC, Rem-C and TEL-MUTE;ESD3Z6V0;
+D10;ESD3Z6V0;JLCPCB;1;5;C21714172;ESD3Z6V0;CBI;Diode_SMD:D_SOD-323;3. Connectors, CDC, Rem-C and TEL-MUTE;ESD3Z6V0;
+D11;PESD1CAN;JLCPCB;1;5;C15771;PESD1CAN,215;Nexperia;Package_TO_SOT_SMD:SOT-23;4. TWAI and TJA1055T transceiver;PESD1CAN;
+D13;USBLC6-2SC6;JLCPCB;1;5;C7519;USBLC6-2SC6;STMicroelectronics;Package_TO_SOT_SMD:SOT-23-6;8. BM83 and USB service port;USBLC6-2SC6;VBUS on pin 5, isolated ground on pin 2.
+D15;BZX84C12;JLCPCB;1;5;C19077471;BZX84C12;hongjiacheng;Package_TO_SOT_SMD:SOT-23;1. Power and voltage sensing;BZX84-C12;
+D16;BAV99;JLCPCB;1;5;C2500;BAV99,215;Nexperia;Package_TO_SOT_SMD:SOT-23;3. Connectors, CDC, Rem-C and TEL-MUTE;BAV99;
+F1;500mA;JLCPCB;1;5;C20616702;1206L050/36NR;LUTE;Fuse:Fuse_1206_3216Metric;1. Power and voltage sensing;500mA;
+FB1;600 Ω @ 100 MHz, 0.5 A;JLCPCB;1;5;C1017;GZ2012D601TF;Sunlord;Inductor_SMD:L_0805_2012Metric;5. Power and signal isolation;600R@100MHz;
+J1;UART 3V3;Manual THT;1;5;C2937625;PZ254V-11-03P;XFCN;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;2. ESP32 and programming;UART 3V3;
+J2;USB SMD 2.54 mm;PCB pads;0;0;;;;VWCDC_BM83:USB_4Pads_P2.54mm;8. BM83 and USB service port;USB SMD 2.54 mm;Four USB wire pads, no paste.
+J4;UART 3V3;Manual THT;1;5;C2937625;PZ254V-11-03P;XFCN;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;8. BM83 and USB service port;UART 3V3;
+JP2;1–2 RX  /  2–3 bypass;PCB pads;0;0;;;;Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm;3. Connectors, CDC, Rem-C and TEL-MUTE;1–2 RX  /  2–3 bypass;
+JP3;OEM closed;PCB pads;0;0;;;;Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm;7. Audi microphone and MIC1 input;OEM closed;
+JP4;MIC 1-2 OEM / 2-3 electret;PCB pads;0;0;;;;Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm;7. Audi microphone and MIC1 input;MIC 1-2 OEM / 2-3 electret;
+JP5;Electret bias;PCB pads;0;0;;;;Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm;7. Audi microphone and MIC1 input;Electret bias;
+JP6;TEST;PCB pads;0;0;;;;Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm;8. BM83 and USB service port;TEST;TEST. Close for BM83 UART programming.
+JP7;BAT;PCB pads;0;0;;;;Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm;8. BM83 and USB service port;BAT;BAT. Solder closed by hand for operation. No copper bridge.
+JP8;ISO EN;PCB pads;0;0;;;;Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm;8. BM83 and USB service port;ISO EN;ISO EN. Close for BM83 service.
+L1;6.8 µH;JLCPCB;1;5;C207841;SLO0630H6R8MTT;Sunltech;VWCDC_BM83:L_Sunltech_SLO0630H;1. Power and voltage sensing;6.8uH;Custom footprint from the SLO0630H Rev. 03 drawing.
+PS1;AM2S-0512SZ;Manual;1;5;;AM2S-0512SZ;Aimtec;VWCDC_BM83:AM2S-Z_SIP4;5. Power and signal isolation;AM2S-0512SZ;Buy separately. Check module height and SIP-4 orientation.
+Q1;SQ2361CES;JLCPCB;1;5;C24287833;SQ2361CES-T1-GE3;Vishay Intertech;Package_TO_SOT_SMD:SOT-23;1. Power and voltage sensing;SQ2361CES;
+Q2;BSS138;JLCPCB;1;5;C7420339;BSS138;hongjiacheng;Package_TO_SOT_SMD:SOT-23;3. Connectors, CDC, Rem-C and TEL-MUTE;BSS138;
+Q3;BSS138;JLCPCB;1;5;C7420339;BSS138;hongjiacheng;Package_TO_SOT_SMD:SOT-23;3. Connectors, CDC, Rem-C and TEL-MUTE;BSS138;
+Q4;BSS138;JLCPCB;1;5;C7420339;BSS138;hongjiacheng;Package_TO_SOT_SMD:SOT-23;8. BM83 and USB service port;BSS138;
+Q5;BSS138;JLCPCB;1;5;C7420339;BSS138;hongjiacheng;Package_TO_SOT_SMD:SOT-23;1. Power and voltage sensing;BSS138;
+Q6;BSS138;JLCPCB;1;5;C7420339;BSS138;hongjiacheng;Package_TO_SOT_SMD:SOT-23;1. Power and voltage sensing;BSS138;
+R1;100 kΩ;JLCPCB;1;5;C25803;0603WAF1003T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Power and voltage sensing;100k;
+R2;100 kΩ;JLCPCB;1;5;C25803;0603WAF1003T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Power and voltage sensing;100k;
+R3;22 kΩ;JLCPCB;1;5;C31850;0603WAF2202T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Power and voltage sensing;22k;
+R4;47 kΩ;JLCPCB;1;5;C25819;0603WAF4702T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Power and voltage sensing;47k;
+R5;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Power and voltage sensing;10k;
+R8;47 kΩ;JLCPCB;1;5;C25819;0603WAF4702T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Power and voltage sensing;47k;
+R9;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Power and voltage sensing;10k;
+R10;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;2. ESP32 and programming;10k;
+R11;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;2. ESP32 and programming;10k;
+R12;1 kΩ;JLCPCB;1;5;C21190;0603WAF1001T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;2. ESP32 and programming;1k;
+R13;100Ω;JLCPCB;1;5;C22775;0603WAF1000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Connectors, CDC, Rem-C and TEL-MUTE;100;
+R14;100Ω;JLCPCB;1;5;C22775;0603WAF1000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Connectors, CDC, Rem-C and TEL-MUTE;100;
+R15;1 kΩ;JLCPCB;1;5;C21190;0603WAF1001T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Connectors, CDC, Rem-C and TEL-MUTE;1k;
+R16;22 kΩ;JLCPCB;1;5;C31850;0603WAF2202T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Connectors, CDC, Rem-C and TEL-MUTE;22k;
+R17;47 kΩ;JLCPCB;1;5;C25819;0603WAF4702T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Connectors, CDC, Rem-C and TEL-MUTE;47k;
+R18;1 kΩ;JLCPCB;1;5;C21190;0603WAF1001T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Connectors, CDC, Rem-C and TEL-MUTE;1k;
+R19;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Connectors, CDC, Rem-C and TEL-MUTE;10k;
+R20;100Ω;JLCPCB;1;5;C22775;0603WAF1000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Connectors, CDC, Rem-C and TEL-MUTE;100;
+R21;1 kΩ;JLCPCB;1;5;C21190;0603WAF1001T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Connectors, CDC, Rem-C and TEL-MUTE;1k;
+R22;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;3. Connectors, CDC, Rem-C and TEL-MUTE;10k;
+R23;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;4. TWAI and TJA1055T transceiver;10k;
+R24;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;4. TWAI and TJA1055T transceiver;10k;
+R25;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;4. TWAI and TJA1055T transceiver;10k;
+R26;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;4. TWAI and TJA1055T transceiver;10k;
+R27;5.6 kΩ;JLCPCB;1;5;C23189;0603WAF5601T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;4. TWAI and TJA1055T transceiver;5.6k;
+R28;5.6 kΩ;JLCPCB;1;5;C23189;0603WAF5601T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;4. TWAI and TJA1055T transceiver;5.6k;
+R29;200Ω;JLCPCB;1;5;C8218;0603WAF2000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Power and signal isolation;200;
+R30;1 kΩ;JLCPCB;1;5;C21190;0603WAF1001T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Power and signal isolation;1k;
+R32;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;10k;
+R33;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;10k;
+R34;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;10k;
+R35;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;10k;
+R36;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;10k;
+R37;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;10k;
+R38;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;10k;
+R39;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;10k;
+R40;100Ω;JLCPCB;1;5;C22775;0603WAF1000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;100;
+R41;47 kΩ;JLCPCB;1;5;C25819;0603WAF4702T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;47k;
+R42;100Ω;JLCPCB;1;5;C22775;0603WAF1000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;100;
+R43;47 kΩ;JLCPCB;1;5;C25819;0603WAF4702T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;47k;
+R44;100Ω;JLCPCB;1;5;C22775;0603WAF1000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;100;
+R45;47 kΩ;JLCPCB;1;5;C25819;0603WAF4702T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;47k;
+R46;100Ω;JLCPCB;1;5;C22775;0603WAF1000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;100;
+R47;0 Ω;JLCPCB;1;5;C21189;0603WAF0000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;0 (JP_AG);Connects AGND_ISO to AUDIO_GND_RADIO.
+R48;22 kΩ;JLCPCB;1;5;C31850;0603WAF2202T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;22k;
+R49;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;6. CDC and TEL audio outputs;10k;
+R50;1M (DNP);DNP;0;0;;;;Resistor_SMD:R_0603_1608Metric;5. Power and signal isolation;1M (DNP);Optional EMC link. Do not fit.
+R51;470 Ω / 0.25 W;JLCPCB;1;5;C2074257;ESR03EZPF4700;ROHM Semicon;Resistor_SMD:R_0603_1608Metric;7. Audi microphone and MIC1 input;470;
+R52;200Ω;JLCPCB;1;5;C8218;0603WAF2000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Audi microphone and MIC1 input;200;
+R53;10Ω;JLCPCB;1;5;C22859;0603WAF100JT5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Audi microphone and MIC1 input;10;
+R54;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Audi microphone and MIC1 input;10k;
+R55;22 kΩ;JLCPCB;1;5;C31850;0603WAF2202T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Audi microphone and MIC1 input;22k;
+R56;0 Ω;JLCPCB;1;5;C21189;0603WAF0000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Audi microphone and MIC1 input;0;U16B configured as a voltage follower.
+R57;30 kΩ;JLCPCB;1;5;C22984;0603WAF3002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Audi microphone and MIC1 input;30k;
+R58;2.2 kΩ;JLCPCB;1;5;C4190;0603WAF2201T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Audi microphone and MIC1 input;2.2k;
+R59;100 kΩ;JLCPCB;1;5;C25803;0603WAF1003T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Audi microphone and MIC1 input;100k;
+R60;100 kΩ;JLCPCB;1;5;C25803;0603WAF1003T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Audi microphone and MIC1 input;100k;
+R61;2.2 kΩ;JLCPCB;1;5;C4190;0603WAF2201T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Audi microphone and MIC1 input;2.2k;
+R62;18 kΩ;JLCPCB;1;5;C25810;0603WAF1802T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Audi microphone and MIC1 input;18k;
+R63;2.2 kΩ;JLCPCB;1;5;C4190;0603WAF2201T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;7. Audi microphone and MIC1 input;2.2k;
+R64;4.7 kΩ;JLCPCB;1;5;C23162;0603WAF4701T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Power and signal isolation;4.7k;
+R65;4.7 kΩ;JLCPCB;1;5;C23162;0603WAF4701T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Power and signal isolation;4.7k;
+R66;4.7 kΩ;JLCPCB;1;5;C23162;0603WAF4701T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Power and signal isolation;4.7k;
+R67;4.7 kΩ;JLCPCB;1;5;C23162;0603WAF4701T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Power and signal isolation;4.7k;
+R69;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;8. BM83 and USB service port;10k;
+R70;100 kΩ;JLCPCB;1;5;C25803;0603WAF1003T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;8. BM83 and USB service port;100k;
+R71;3.3 kΩ / 0.25 W;JLCPCB;1;5;C4098385;RCS06033K30FKEA;Vishay Intertech;Resistor_SMD:R_0603_1608Metric;1. Power and voltage sensing;3.3k;
+R72;4.7 kΩ;JLCPCB;1;5;C23162;0603WAF4701T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Power and voltage sensing;4.7k;
+R73;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Power and voltage sensing;10k;
+R74;100Ω;JLCPCB;1;5;C22775;0603WAF1000T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Power and voltage sensing;100;
+R75;4.7 kΩ;JLCPCB;1;5;C23162;0603WAF4701T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Power and signal isolation;4.7k;
+R76;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Power and signal isolation;10k;
+R77;18 kΩ;JLCPCB;1;5;C25810;0603WAF1802T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;1. Power and voltage sensing;18k;In parallel with R5.
+R78;2.2 kΩ;JLCPCB;1;5;C4190;0603WAF2201T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Power and signal isolation;2.2k;In parallel with R29.
+R79;10 kΩ;JLCPCB;1;5;C25804;0603WAF1002T5E;UNI-ROYAL(Uniroyal Elec);Resistor_SMD:R_0603_1608Metric;5. Power and signal isolation;10k;Pulls U10 EN2 up to +3V3_BT.
+SW1;RESET;Manual;1;5;C2886898;TL3342F160QG;E-Switch;Button_Switch_SMD:SW_SPST_TL3342;2. ESP32 and programming;RESET;
+SW2;BOOT;Manual;1;5;C2886898;TL3342F160QG;E-Switch;Button_Switch_SMD:SW_SPST_TL3342;2. ESP32 and programming;BOOT;
+SW3;RESET BT;Manual;1;5;C2886898;TL3342F160QG;E-Switch;Button_Switch_SMD:SW_SPST_TL3342;8. BM83 and USB service port;RESET BT;
+TP1;TestPoint;PCB pads;0;0;;;;TestPoint:TestPoint_Pad_D1.5mm;7. Audi microphone and MIC1 input;TestPoint;
+TP2;TestPoint;PCB pads;0;0;;;;TestPoint:TestPoint_Pad_D1.5mm;7. Audi microphone and MIC1 input;TestPoint;
+TP3;TestPoint;PCB pads;0;0;;;;TestPoint:TestPoint_Pad_D1.5mm;7. Audi microphone and MIC1 input;TestPoint;
+TP4;TP_VBAT;PCB pads;0;0;;;;TestPoint:TestPoint_Pad_D1.5mm;1. Power and voltage sensing;TP_VBAT;
+U1;LMR51430;JLCPCB;1;5;C5185863;LMR51430XDDCR;Texas Instruments;Package_TO_SOT_SMD:SOT-23-6;1. Power and voltage sensing;LMR51430;
+U2;AP2112K-3.3;JLCPCB;1;5;C51118;AP2112K-3.3TRG1;Diodes Incorporated;Package_TO_SOT_SMD:SOT-23-5;1. Power and voltage sensing;AP2112K-3.3;
+U3;ESP32-WROOM-32E-N8;Manual;1;5;C701342;ESP32-WROOM-32E-N8;Espressif Systems;VWCDC_BM83:ESP32-WROOM-32E_Edge;2. ESP32 and programming;ESP32-WROOM-32E-N8;Hand solder. 8 MB for OTA. Check pad access and antenna clearance.
+U4;SN74AHCT541PWR;JLCPCB;1;5;C50989;SN74AHCT541PWR;Texas Instruments;Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm;3. Connectors, CDC, Rem-C and TEL-MUTE;SN74AHCT541PWR;Five channels including CAN TX.
+U5;SN74LVC125A;JLCPCB;1;5;C7661;SN74LVC125ADR;Texas Instruments;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;3. Connectors, CDC, Rem-C and TEL-MUTE;SN74LVC125A;
+U7;SN74LVC1G17;Manual;1;5;C7836;SN74LVC1G17DBVR;Texas Instruments;Package_TO_SOT_SMD:SOT-23-5;3. Connectors, CDC, Rem-C and TEL-MUTE;SN74LVC1G17;Keep the Schmitt input. Check stock before ordering.
+U8;TJA1055T/CM,118;On hand;1;5;C2671670;TJA1055T/CM,118;NXP Semicon;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;4. TWAI and TJA1055T transceiver;TJA1055T/CM,118;Use existing stock. Do not order.
+U9;LM317LBDR2G;JLCPCB;1;5;C274645;LM317LBDR2G;onsemi;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;5. Power and signal isolation;LM317LBDR2G;
+U10;ISO7241CDWR;JLCPCB;1;5;C133245;ISO7241CDWR;Texas Instruments;Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm;5. Power and signal isolation;ISO7241CDWR;
+U11;ISO7241CDWR;JLCPCB;1;5;C133245;ISO7241CDWR;Texas Instruments;Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm;5. Power and signal isolation;ISO7241CDWR;
+U12;AP2112K-3.3;JLCPCB;1;5;C51118;AP2112K-3.3TRG1;Diodes Incorporated;Package_TO_SOT_SMD:SOT-23-5;6. CDC and TEL audio outputs;AP2112K-3.3;Same part as U2. Pin 4 unconnected.
+U13;BM83SM1-00AA;Manual;1;5;C1558669;BM83SM1-00AA;Microchip Tech;RF_Module:Microchip_BM83;8. BM83 and USB service port;BM83SM1-00AA;Check firmware version and underside pad assembly before soldering.
+U14;OPA1678;JLCPCB;1;5;C192421;OPA1678IDR;Texas Instruments;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;6. CDC and TEL audio outputs;OPA1678;
+U15;TMUX1133PWR;JLCPCB;1;5;C1849385;TMUX1133PWR;Texas Instruments;Package_SO:TSSOP-16_4.4x5mm_P0.65mm;6. CDC and TEL audio outputs;TMUX1133PWR;
+U16;OPA1678;JLCPCB;1;5;C192421;OPA1678IDR;Texas Instruments;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;7. Audi microphone and MIC1 input;OPA1678;
+U17;L78M05ABDT-TR;JLCPCB;1;5;C58069;L78M05ABDT-TR;STMicroelectronics;Package_TO_SOT_SMD:TO-252-2;5. Power and signal isolation;L78M05ABDT-TR;
+X1;Micro-Fit 16p;Manual THT;1;5;C277731;430451600;MOLEX;Connector_Molex:Molex_Micro-Fit_3.0_43045-1600_2x08_P3.00mm_Horizontal;3. Connectors, CDC, Rem-C and TEL-MUTE;Micro-Fit 16p;
+X2;Micro-Fit 4p;Manual THT;1;5;C122413;430450400;MOLEX;Connector_Molex:Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal;3. Connectors, CDC, Rem-C and TEL-MUTE;Micro-Fit 4p;

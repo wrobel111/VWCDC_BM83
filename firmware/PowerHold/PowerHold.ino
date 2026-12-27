@@ -1,5 +1,6 @@
-// Test stołowy dla HW 0.1. Odłącz USB, adaptery i radio. JP7 otwarta, JP8 zwarta, JP6 otwarta. Użyj zasilacza 12 V na X1.16 i steruj ACC na X1.14 względem X1.8.
-// Nie wgrywaj na jedyny egzemplarz bez zachowania docelowego firmware.
+// HW 0.1 bench test. Disconnect USB, adapters and radio. Open JP6 and JP7, close JP8.
+// Supply 12 V at X1.16 and switch ACC on X1.14, both relative to X1.8.
+// Back up the application firmware before flashing your only board.
 #include <Arduino.h>
 #include "AccTimer.h"
 
@@ -9,7 +10,7 @@ AccTimer::State previous = AccTimer::State::Run;
 
 void setup() {
     pinMode(holdPin, OUTPUT);
-    digitalWrite(holdPin, HIGH);  // przed inicjalizacją pozostałych urządzeń
+    digitalWrite(holdPin, HIGH);  // before initializing other peripherals
     pinMode(accPin, INPUT);
     analogSetPinAttenuation(accPin, ADC_11db);
     Serial.begin(115200);
@@ -26,16 +27,16 @@ void loop() {
     previous = state;
     switch (state) {
         case AccTimer::State::Shutdown:
-            // W emulatorze rozpocznij wyciszanie i zamknięcie sesji BM83.
-            Serial.println("ACC OFF - przygotowanie do wylaczenia");
+            // In the emulator, mute audio and start closing the BM83 session.
+            Serial.println("ACC OFF - preparing to shut down");
             break;
         case AccTimer::State::Run:
             digitalWrite(holdPin, HIGH);
-            // W emulatorze przywróć sesję BM83 i audio, jeśli zamykanie się zaczęło.
-            Serial.println("ACC ON - anulowano wylaczenie");
+            // Restore the BM83 session and audio if shutdown has started.
+            Serial.println("ACC ON - shutdown canceled");
             break;
         case AccTimer::State::Release:
-            // W emulatorze zakończ procedurę BM83 przed tą chwilą.
+            // Complete BM83 shutdown before reaching this point.
             digitalWrite(holdPin, LOW);
             break;
     }

@@ -264,7 +264,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "audi-cdc-bt.kicad_pro",
+    "filename": "vwcdc_bm83.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -315,8 +315,8 @@
     "legacy_lib_list": [],
     "top_level_sheets": [
       {
-        "filename": "audi-cdc-bt.kicad_sch",
-        "name": "audi-cdc-bt",
+        "filename": "vwcdc_bm83.kicad_sch",
+        "name": "vwcdc_bm83",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ]
@@ -328,35 +328,35 @@
     ],
     [
       "135bf311-c909-4ad0-90d5-81fb886c0f8d",
-      "Zasilanie i pomiar napięć"
+      "Power and voltage sensing"
     ],
     [
       "d5871031-c667-4a8e-b851-36b045c4527d",
-      "ESP32 i programowanie"
+      "ESP32 and programming"
     ],
     [
       "e300d5fd-c3ef-40ab-b739-be8a5cc2f972",
-      "Złącza, CDC, Rem-C i TEL-MUTE"
+      "Connectors, CDC, Rem-C and TEL-MUTE"
     ],
     [
       "5cbf6782-e521-4bcb-b9ea-0adbf92d9964",
-      "TWAI i transceiver TJA1055T"
+      "TWAI and TJA1055T transceiver"
     ],
     [
       "56ed8e15-ffaf-4d50-96f7-56f96a3caae9",
-      "Izolacja zasilania i sygnałów"
+      "Power and signal isolation"
     ],
     [
       "d571ef90-3703-4a23-9ea6-bee5e520723c",
-      "Wyjścia audio CDC i TEL"
+      "CDC and TEL audio outputs"
     ],
     [
       "2ad43555-8420-4ff7-8f68-a8ac3c43d6df",
-      "Mikrofon Audi i wejście MIC1"
+      "Audi microphone and MIC1 input"
     ],
     [
       "b1733b10-7b72-43b1-9c89-a2a1bc41c385",
-      "BM83 i port serwisowy USB"
+      "BM83 and USB service port"
     ]
   ],
   "text_variables": {},

@@ -1,10 +1,10 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-27T21:13:30+0100",
+    "date": "2026-12-27T21:25:15+0100",
     "kicad_version": "9.0.2",
     "schematic_parity": [],
-    "source": "audi-cdc-bt.kicad_pcb",
+    "source": "vwcdc_bm83.kicad_pcb",
     "unconnected_items": [
         {
             "description": "Missing connection between items",
@@ -1804,7 +1804,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/1. Zasilanie i pomiar napięć/ACC_GATE] of R71 on F.Cu",
+                    "description": "Pad 2 [/1. Power and voltage sensing/ACC_GATE] of R71 on F.Cu",
                     "pos": {
                         "x": 126.775,
                         "y": 77.684
@@ -1812,7 +1812,7 @@
                     "uuid": "f24acae9-29f1-4aa8-bd47-af0873842428"
                 },
                 {
-                    "description": "Pad 1 [/1. Zasilanie i pomiar napięć/ACC_GATE] of R72 on F.Cu",
+                    "description": "Pad 1 [/1. Power and voltage sensing/ACC_GATE] of R72 on F.Cu",
                     "pos": {
                         "x": 125.125,
                         "y": 75.98
@@ -1827,7 +1827,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 3 [/1. Zasilanie i pomiar napięć/ACC_GATE] of D15 on F.Cu",
+                    "description": "Pad 3 [/1. Power and voltage sensing/ACC_GATE] of D15 on F.Cu",
                     "pos": {
                         "x": 126.8875,
                         "y": 80.408999
@@ -1835,7 +1835,7 @@
                     "uuid": "8f5e687f-b791-4f1a-b8ab-490458177ad7"
                 },
                 {
-                    "description": "Pad 2 [/1. Zasilanie i pomiar napięć/ACC_GATE] of R71 on F.Cu",
+                    "description": "Pad 2 [/1. Power and voltage sensing/ACC_GATE] of R71 on F.Cu",
                     "pos": {
                         "x": 126.775,
                         "y": 77.684
@@ -1850,7 +1850,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/1. Zasilanie i pomiar napięć/ACC_GATE] of Q5 on F.Cu",
+                    "description": "Pad 1 [/1. Power and voltage sensing/ACC_GATE] of Q5 on F.Cu",
                     "pos": {
                         "x": 125.0125,
                         "y": 88.035
@@ -1858,7 +1858,7 @@
                     "uuid": "83b86a6d-e32f-4f5d-a178-462a453338f9"
                 },
                 {
-                    "description": "Pad 3 [/1. Zasilanie i pomiar napięć/ACC_GATE] of D15 on F.Cu",
+                    "description": "Pad 3 [/1. Power and voltage sensing/ACC_GATE] of D15 on F.Cu",
                     "pos": {
                         "x": 126.8875,
                         "y": 80.408999
@@ -4081,7 +4081,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/3. Złącza, CDC, Rem-C i TEL-MUTE/REMC_OUT] of R20 on F.Cu",
+                    "description": "Pad 2 [/3. Connectors, CDC, Rem-C and TEL-MUTE/REMC_OUT] of R20 on F.Cu",
                     "pos": {
                         "x": 120.031,
                         "y": 109.05
@@ -4089,7 +4089,7 @@
                     "uuid": "339006a6-9e8a-4638-90e3-3688664bbf1e"
                 },
                 {
-                    "description": "Pad 1 [/3. Złącza, CDC, Rem-C i TEL-MUTE/REMC_OUT] of D9 on F.Cu",
+                    "description": "Pad 1 [/3. Connectors, CDC, Rem-C and TEL-MUTE/REMC_OUT] of D9 on F.Cu",
                     "pos": {
                         "x": 116.526,
                         "y": 110.063
@@ -4104,7 +4104,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/3. Złącza, CDC, Rem-C i TEL-MUTE/REMC_OUT] of D9 on F.Cu",
+                    "description": "Pad 1 [/3. Connectors, CDC, Rem-C and TEL-MUTE/REMC_OUT] of D9 on F.Cu",
                     "pos": {
                         "x": 116.526,
                         "y": 110.063
@@ -4112,7 +4112,7 @@
                     "uuid": "81af50f2-f791-4e44-b0f9-27a4b842a603"
                 },
                 {
-                    "description": "Pad 3 [/3. Złącza, CDC, Rem-C i TEL-MUTE/REMC_OUT] of JP2 on F.Cu",
+                    "description": "Pad 3 [/3. Connectors, CDC, Rem-C and TEL-MUTE/REMC_OUT] of JP2 on F.Cu",
                     "pos": {
                         "x": 119.9,
                         "y": 117.0
@@ -4127,7 +4127,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "PTH pad 4 [/3. Złącza, CDC, Rem-C i TEL-MUTE/REMC_OUT] of X2",
+                    "description": "PTH pad 4 [/3. Connectors, CDC, Rem-C and TEL-MUTE/REMC_OUT] of X2",
                     "pos": {
                         "x": 106.0,
                         "y": 112.4
@@ -4135,7 +4135,7 @@
                     "uuid": "dcda9901-7c44-47a5-a4fb-ab44c0cb1832"
                 },
                 {
-                    "description": "Pad 1 [/3. Złącza, CDC, Rem-C i TEL-MUTE/REMC_OUT] of D9 on F.Cu",
+                    "description": "Pad 1 [/3. Connectors, CDC, Rem-C and TEL-MUTE/REMC_OUT] of D9 on F.Cu",
                     "pos": {
                         "x": 116.526,
                         "y": 110.063
@@ -5829,7 +5829,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 23 [/8. BM83 i port serwisowy USB/BAT_BT] of U13 on F.Cu",
+                    "description": "Pad 23 [/8. BM83 and USB service port/BAT_BT] of U13 on F.Cu",
                     "pos": {
                         "x": 158.75,
                         "y": 77.1
@@ -5837,7 +5837,7 @@
                     "uuid": "d59a1ebf-c2a1-41af-8dd9-54e52773c9fa"
                 },
                 {
-                    "description": "Pad 1 [/8. BM83 i port serwisowy USB/BAT_BT] of C63 on F.Cu",
+                    "description": "Pad 1 [/8. BM83 and USB service port/BAT_BT] of C63 on F.Cu",
                     "pos": {
                         "x": 157.025,
                         "y": 79.35
@@ -5852,7 +5852,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/8. BM83 i port serwisowy USB/BAT_BT] of C63 on F.Cu",
+                    "description": "Pad 1 [/8. BM83 and USB service port/BAT_BT] of C63 on F.Cu",
                     "pos": {
                         "x": 157.025,
                         "y": 79.35
@@ -5860,7 +5860,7 @@
                     "uuid": "68d7c50b-9517-433b-8acf-8357fec74a64"
                 },
                 {
-                    "description": "Pad 2 [/8. BM83 i port serwisowy USB/BAT_BT] of JP7 on F.Cu",
+                    "description": "Pad 2 [/8. BM83 and USB service port/BAT_BT] of JP7 on F.Cu",
                     "pos": {
                         "x": 162.85,
                         "y": 83.2
@@ -5875,7 +5875,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/1. Zasilanie i pomiar napięć/EN_BUCK] of R3 on F.Cu",
+                    "description": "Pad 1 [/1. Power and voltage sensing/EN_BUCK] of R3 on F.Cu",
                     "pos": {
                         "x": 120.875,
                         "y": 84.404
@@ -5883,7 +5883,7 @@
                     "uuid": "e3035b65-ded2-41ae-89e6-1aec44fccd43"
                 },
                 {
-                    "description": "Pad 5 [/1. Zasilanie i pomiar napięć/EN_BUCK] of U1 on F.Cu",
+                    "description": "Pad 5 [/1. Power and voltage sensing/EN_BUCK] of U1 on F.Cu",
                     "pos": {
                         "x": 118.9585,
                         "y": 87.029
@@ -5898,7 +5898,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/1. Zasilanie i pomiar napięć/EN_BUCK] of Q6 on F.Cu",
+                    "description": "Pad 2 [/1. Power and voltage sensing/EN_BUCK] of Q6 on F.Cu",
                     "pos": {
                         "x": 125.0125,
                         "y": 85.009
@@ -5906,7 +5906,7 @@
                     "uuid": "4a1bd4ea-3bbb-445f-8d4a-45d0ad59a216"
                 },
                 {
-                    "description": "Pad 1 [/1. Zasilanie i pomiar napięć/EN_BUCK] of R3 on F.Cu",
+                    "description": "Pad 1 [/1. Power and voltage sensing/EN_BUCK] of R3 on F.Cu",
                     "pos": {
                         "x": 120.875,
                         "y": 84.404
@@ -5921,7 +5921,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/1. Zasilanie i pomiar napięć/EN_BUCK] of Q5 on F.Cu",
+                    "description": "Pad 2 [/1. Power and voltage sensing/EN_BUCK] of Q5 on F.Cu",
                     "pos": {
                         "x": 125.0125,
                         "y": 89.935
@@ -5929,7 +5929,7 @@
                     "uuid": "0e5fd837-2557-4f2c-b65d-98602a2a3afa"
                 },
                 {
-                    "description": "Pad 2 [/1. Zasilanie i pomiar napięć/EN_BUCK] of Q6 on F.Cu",
+                    "description": "Pad 2 [/1. Power and voltage sensing/EN_BUCK] of Q6 on F.Cu",
                     "pos": {
                         "x": 125.0125,
                         "y": 85.009
@@ -6450,7 +6450,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/6. Wyjścia audio CDC i TEL/AMP_R] of C42 on F.Cu",
+                    "description": "Pad 2 [/6. CDC and TEL audio outputs/AMP_R] of C42 on F.Cu",
                     "pos": {
                         "x": 153.81,
                         "y": 84.411
@@ -6458,7 +6458,7 @@
                     "uuid": "179fdeae-36c6-48a5-b053-de1d42234c3e"
                 },
                 {
-                    "description": "Pad 2 [/6. Wyjścia audio CDC i TEL/AMP_R] of R39 on F.Cu",
+                    "description": "Pad 2 [/6. CDC and TEL audio outputs/AMP_R] of R39 on F.Cu",
                     "pos": {
                         "x": 153.86,
                         "y": 82.706
@@ -6473,7 +6473,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/6. Wyjścia audio CDC i TEL/AMP_R] of R39 on F.Cu",
+                    "description": "Pad 2 [/6. CDC and TEL audio outputs/AMP_R] of R39 on F.Cu",
                     "pos": {
                         "x": 153.86,
                         "y": 82.706
@@ -6481,7 +6481,7 @@
                     "uuid": "8e04ffd3-6b0b-49c2-a115-62014dc00650"
                 },
                 {
-                    "description": "Pad 7 [/6. Wyjścia audio CDC i TEL/AMP_R] of U14 on F.Cu",
+                    "description": "Pad 7 [/6. CDC and TEL audio outputs/AMP_R] of U14 on F.Cu",
                     "pos": {
                         "x": 151.53,
                         "y": 75.035999
@@ -6496,7 +6496,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/6. Wyjścia audio CDC i TEL/AMP_R] of U15 on F.Cu",
+                    "description": "Pad 2 [/6. CDC and TEL audio outputs/AMP_R] of U15 on F.Cu",
                     "pos": {
                         "x": 151.7715,
                         "y": 96.374
@@ -6504,7 +6504,7 @@
                     "uuid": "b9ac1628-3503-4d82-861e-411208adf576"
                 },
                 {
-                    "description": "Pad 2 [/6. Wyjścia audio CDC i TEL/AMP_R] of C42 on F.Cu",
+                    "description": "Pad 2 [/6. CDC and TEL audio outputs/AMP_R] of C42 on F.Cu",
                     "pos": {
                         "x": 153.81,
                         "y": 84.411
@@ -6519,7 +6519,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/6. Wyjścia audio CDC i TEL/AMP_L] of R35 on F.Cu",
+                    "description": "Pad 2 [/6. CDC and TEL audio outputs/AMP_L] of R35 on F.Cu",
                     "pos": {
                         "x": 152.1,
                         "y": 70.006
@@ -6527,7 +6527,7 @@
                     "uuid": "c18c24e6-e440-43c3-b016-fddf70341853"
                 },
                 {
-                    "description": "Pad 2 [/6. Wyjścia audio CDC i TEL/AMP_L] of C39 on F.Cu",
+                    "description": "Pad 2 [/6. CDC and TEL audio outputs/AMP_L] of C39 on F.Cu",
                     "pos": {
                         "x": 148.845,
                         "y": 70.321
@@ -6542,7 +6542,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/6. Wyjścia audio CDC i TEL/AMP_L] of C39 on F.Cu",
+                    "description": "Pad 2 [/6. CDC and TEL audio outputs/AMP_L] of C39 on F.Cu",
                     "pos": {
                         "x": 148.845,
                         "y": 70.321
@@ -6550,7 +6550,7 @@
                     "uuid": "1e2c5a51-f191-4060-af88-c6ab654685dd"
                 },
                 {
-                    "description": "Pad 1 [/6. Wyjścia audio CDC i TEL/AMP_L] of U14 on F.Cu",
+                    "description": "Pad 1 [/6. CDC and TEL audio outputs/AMP_L] of U14 on F.Cu",
                     "pos": {
                         "x": 146.58,
                         "y": 73.765999
@@ -6565,7 +6565,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 5 [/6. Wyjścia audio CDC i TEL/AMP_L] of U15 on F.Cu",
+                    "description": "Pad 5 [/6. CDC and TEL audio outputs/AMP_L] of U15 on F.Cu",
                     "pos": {
                         "x": 151.7715,
                         "y": 98.324
@@ -6573,7 +6573,7 @@
                     "uuid": "499bd89d-f1c1-45c4-aa42-6de2ccecfb00"
                 },
                 {
-                    "description": "Pad 12 [/6. Wyjścia audio CDC i TEL/AMP_L] of U15 on F.Cu",
+                    "description": "Pad 12 [/6. CDC and TEL audio outputs/AMP_L] of U15 on F.Cu",
                     "pos": {
                         "x": 157.4965,
                         "y": 98.324
@@ -6588,7 +6588,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/6. Wyjścia audio CDC i TEL/AMP_L] of U14 on F.Cu",
+                    "description": "Pad 1 [/6. CDC and TEL audio outputs/AMP_L] of U14 on F.Cu",
                     "pos": {
                         "x": 146.58,
                         "y": 73.765999
@@ -6596,7 +6596,7 @@
                     "uuid": "a0bcd776-d77f-4f7e-8d51-bad08f72c7cd"
                 },
                 {
-                    "description": "Pad 5 [/6. Wyjścia audio CDC i TEL/AMP_L] of U15 on F.Cu",
+                    "description": "Pad 5 [/6. CDC and TEL audio outputs/AMP_L] of U15 on F.Cu",
                     "pos": {
                         "x": 151.7715,
                         "y": 98.324
@@ -7255,7 +7255,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/8. BM83 i port serwisowy USB/RST_N] of SW3 on F.Cu",
+                    "description": "Pad 1 [/8. BM83 and USB service port/RST_N] of SW3 on F.Cu",
                     "pos": {
                         "x": 171.744999,
                         "y": 89.1
@@ -7263,7 +7263,7 @@
                     "uuid": "a18a648a-d9f8-40ed-aede-e7d6845232b7"
                 },
                 {
-                    "description": "Pad 1 [/8. BM83 i port serwisowy USB/RST_N] of SW3 on F.Cu",
+                    "description": "Pad 1 [/8. BM83 and USB service port/RST_N] of SW3 on F.Cu",
                     "pos": {
                         "x": 178.044999,
                         "y": 89.1
@@ -7278,7 +7278,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 3 [/8. BM83 i port serwisowy USB/RST_N] of Q4 on F.Cu",
+                    "description": "Pad 3 [/8. BM83 and USB service port/RST_N] of Q4 on F.Cu",
                     "pos": {
                         "x": 172.5025,
                         "y": 76.1
@@ -7286,7 +7286,7 @@
                     "uuid": "bf0010c4-d995-42e0-9b14-5b6815d3a105"
                 },
                 {
-                    "description": "Pad 1 [/8. BM83 i port serwisowy USB/RST_N] of SW3 on F.Cu",
+                    "description": "Pad 1 [/8. BM83 and USB service port/RST_N] of SW3 on F.Cu",
                     "pos": {
                         "x": 171.744999,
                         "y": 89.1
@@ -7301,7 +7301,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 43 [/8. BM83 i port serwisowy USB/RST_N] of U13 on F.Cu",
+                    "description": "Pad 43 [/8. BM83 and USB service port/RST_N] of U13 on F.Cu",
                     "pos": {
                         "x": 168.5,
                         "y": 63.45
@@ -7309,7 +7309,7 @@
                     "uuid": "b97cd752-7428-442f-8d66-992cb2f5d4a4"
                 },
                 {
-                    "description": "Pad 3 [/8. BM83 i port serwisowy USB/RST_N] of Q4 on F.Cu",
+                    "description": "Pad 3 [/8. BM83 and USB service port/RST_N] of Q4 on F.Cu",
                     "pos": {
                         "x": 172.5025,
                         "y": 76.1
@@ -7439,7 +7439,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "PTH pad 6 [/3. Złącza, CDC, Rem-C i TEL-MUTE/CDC_CLK] of X1",
+                    "description": "PTH pad 6 [/3. Connectors, CDC, Rem-C and TEL-MUTE/CDC_CLK] of X1",
                     "pos": {
                         "x": 132.0,
                         "y": 115.4
@@ -7447,7 +7447,7 @@
                     "uuid": "8fafbd0e-2997-4c4c-bc9b-2be97a68ea96"
                 },
                 {
-                    "description": "Pad 1 [/3. Złącza, CDC, Rem-C i TEL-MUTE/CDC_CLK] of D5 on F.Cu",
+                    "description": "Pad 1 [/3. Connectors, CDC, Rem-C and TEL-MUTE/CDC_CLK] of D5 on F.Cu",
                     "pos": {
                         "x": 132.5,
                         "y": 110.051
@@ -7462,7 +7462,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/3. Złącza, CDC, Rem-C i TEL-MUTE/CDC_CLK] of D5 on F.Cu",
+                    "description": "Pad 1 [/3. Connectors, CDC, Rem-C and TEL-MUTE/CDC_CLK] of D5 on F.Cu",
                     "pos": {
                         "x": 132.5,
                         "y": 110.051
@@ -7470,7 +7470,7 @@
                     "uuid": "a16a020f-b490-4eb3-ad29-bcc72985470f"
                 },
                 {
-                    "description": "Pad 2 [/3. Złącza, CDC, Rem-C i TEL-MUTE/CDC_CLK] of R13 on F.Cu",
+                    "description": "Pad 2 [/3. Connectors, CDC, Rem-C and TEL-MUTE/CDC_CLK] of R13 on F.Cu",
                     "pos": {
                         "x": 118.87,
                         "y": 94.249
@@ -7531,7 +7531,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "PTH pad 1 [/2. ESP32 i programowanie/PROG_RX] of J1",
+                    "description": "PTH pad 1 [/2. ESP32 and programming/PROG_RX] of J1",
                     "pos": {
                         "x": 97.07,
                         "y": 65.599999
@@ -7539,7 +7539,7 @@
                     "uuid": "161ca63b-5464-4de0-922c-94c0d261764d"
                 },
                 {
-                    "description": "Pad 34 [/2. ESP32 i programowanie/PROG_RX] of U3 on F.Cu",
+                    "description": "Pad 34 [/2. ESP32 and programming/PROG_RX] of U3 on F.Cu",
                     "pos": {
                         "x": 123.08,
                         "y": 61.01
@@ -7554,7 +7554,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "PTH pad 2 [/2. ESP32 i programowanie/PROG_TX] of J1",
+                    "description": "PTH pad 2 [/2. ESP32 and programming/PROG_TX] of J1",
                     "pos": {
                         "x": 97.07,
                         "y": 68.139999
@@ -7562,7 +7562,7 @@
                     "uuid": "a62b936a-458a-46cd-98dc-148248cba11d"
                 },
                 {
-                    "description": "Pad 35 [/2. ESP32 i programowanie/PROG_TX] of U3 on F.Cu",
+                    "description": "Pad 35 [/2. ESP32 and programming/PROG_TX] of U3 on F.Cu",
                     "pos": {
                         "x": 123.08,
                         "y": 59.74
@@ -7692,7 +7692,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 6 [/8. BM83 i port serwisowy USB/USB_DM] of D13 on F.Cu",
+                    "description": "Pad 6 [/8. BM83 and USB service port/USB_DM] of D13 on F.Cu",
                     "pos": {
                         "x": 170.7225,
                         "y": 70.35
@@ -7700,7 +7700,7 @@
                     "uuid": "4dd01be6-8bf8-4ce4-9272-5112ab861017"
                 },
                 {
-                    "description": "Pad 36 [/8. BM83 i port serwisowy USB/USB_DM] of U13 on F.Cu",
+                    "description": "Pad 36 [/8. BM83 and USB service port/USB_DM] of U13 on F.Cu",
                     "pos": {
                         "x": 168.5,
                         "y": 70.45
@@ -7715,7 +7715,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/8. BM83 i port serwisowy USB/USB_DM] of D13 on F.Cu",
+                    "description": "Pad 1 [/8. BM83 and USB service port/USB_DM] of D13 on F.Cu",
                     "pos": {
                         "x": 172.9975,
                         "y": 70.35
@@ -7723,7 +7723,7 @@
                     "uuid": "f8ab3123-0958-4d56-8ca4-98a978d91bf8"
                 },
                 {
-                    "description": "Pad 6 [/8. BM83 i port serwisowy USB/USB_DM] of D13 on F.Cu",
+                    "description": "Pad 6 [/8. BM83 and USB service port/USB_DM] of D13 on F.Cu",
                     "pos": {
                         "x": 170.7225,
                         "y": 70.35
@@ -7738,7 +7738,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/8. BM83 i port serwisowy USB/USB_DM] of J2 on F.Cu",
+                    "description": "Pad 2 [/8. BM83 and USB service port/USB_DM] of J2 on F.Cu",
                     "pos": {
                         "x": 177.55,
                         "y": 70.76
@@ -7746,7 +7746,7 @@
                     "uuid": "fa6e5d73-dbfa-4cfc-a29f-b71ae66c4fd7"
                 },
                 {
-                    "description": "Pad 1 [/8. BM83 i port serwisowy USB/USB_DM] of D13 on F.Cu",
+                    "description": "Pad 1 [/8. BM83 and USB service port/USB_DM] of D13 on F.Cu",
                     "pos": {
                         "x": 172.9975,
                         "y": 70.35
@@ -7761,7 +7761,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 3 [/8. BM83 i port serwisowy USB/USB_DP] of D13 on F.Cu",
+                    "description": "Pad 3 [/8. BM83 and USB service port/USB_DP] of D13 on F.Cu",
                     "pos": {
                         "x": 172.9975,
                         "y": 68.45
@@ -7769,7 +7769,7 @@
                     "uuid": "a4ebfdd4-bd88-46c1-877d-fcca6a0a76ff"
                 },
                 {
-                    "description": "Pad 4 [/8. BM83 i port serwisowy USB/USB_DP] of D13 on F.Cu",
+                    "description": "Pad 4 [/8. BM83 and USB service port/USB_DP] of D13 on F.Cu",
                     "pos": {
                         "x": 170.7225,
                         "y": 68.45
@@ -7784,7 +7784,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 4 [/8. BM83 i port serwisowy USB/USB_DP] of D13 on F.Cu",
+                    "description": "Pad 4 [/8. BM83 and USB service port/USB_DP] of D13 on F.Cu",
                     "pos": {
                         "x": 170.7225,
                         "y": 68.45
@@ -7792,7 +7792,7 @@
                     "uuid": "08bd9544-8782-49d6-90b9-25818999f5e2"
                 },
                 {
-                    "description": "Pad 37 [/8. BM83 i port serwisowy USB/USB_DP] of U13 on F.Cu",
+                    "description": "Pad 37 [/8. BM83 and USB service port/USB_DP] of U13 on F.Cu",
                     "pos": {
                         "x": 168.5,
                         "y": 69.45
@@ -7807,7 +7807,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 3 [/8. BM83 i port serwisowy USB/USB_DP] of J2 on F.Cu",
+                    "description": "Pad 3 [/8. BM83 and USB service port/USB_DP] of J2 on F.Cu",
                     "pos": {
                         "x": 177.55,
                         "y": 68.22
@@ -7815,7 +7815,7 @@
                     "uuid": "aa52b43a-d135-407e-a9a0-03c50980c536"
                 },
                 {
-                    "description": "Pad 3 [/8. BM83 i port serwisowy USB/USB_DP] of D13 on F.Cu",
+                    "description": "Pad 3 [/8. BM83 and USB service port/USB_DP] of D13 on F.Cu",
                     "pos": {
                         "x": 172.9975,
                         "y": 68.45
@@ -7830,7 +7830,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 5 [/8. BM83 i port serwisowy USB/USB_VBUS] of D13 on F.Cu",
+                    "description": "Pad 5 [/8. BM83 and USB service port/USB_VBUS] of D13 on F.Cu",
                     "pos": {
                         "x": 170.7225,
                         "y": 69.4
@@ -7838,7 +7838,7 @@
                     "uuid": "e887128f-ecd1-4be9-b960-69fc1bad8279"
                 },
                 {
-                    "description": "Pad 1 [/8. BM83 i port serwisowy USB/USB_VBUS] of C64 on F.Cu",
+                    "description": "Pad 1 [/8. BM83 and USB service port/USB_VBUS] of C64 on F.Cu",
                     "pos": {
                         "x": 171.085,
                         "y": 72.4
@@ -7853,7 +7853,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/8. BM83 i port serwisowy USB/USB_VBUS] of C64 on F.Cu",
+                    "description": "Pad 1 [/8. BM83 and USB service port/USB_VBUS] of C64 on F.Cu",
                     "pos": {
                         "x": 171.085,
                         "y": 72.4
@@ -7861,7 +7861,7 @@
                     "uuid": "9a83f2ad-ac69-4bc4-943d-4c2f63109f95"
                 },
                 {
-                    "description": "Pad 1 [/8. BM83 i port serwisowy USB/USB_VBUS] of J2 on F.Cu",
+                    "description": "Pad 1 [/8. BM83 and USB service port/USB_VBUS] of J2 on F.Cu",
                     "pos": {
                         "x": 177.55,
                         "y": 73.3
@@ -7876,7 +7876,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/8. BM83 i port serwisowy USB/USB_VBUS] of C64 on F.Cu",
+                    "description": "Pad 1 [/8. BM83 and USB service port/USB_VBUS] of C64 on F.Cu",
                     "pos": {
                         "x": 171.085,
                         "y": 72.4
@@ -7884,7 +7884,7 @@
                     "uuid": "9a83f2ad-ac69-4bc4-943d-4c2f63109f95"
                 },
                 {
-                    "description": "Pad 22 [/8. BM83 i port serwisowy USB/USB_VBUS] of U13 on F.Cu",
+                    "description": "Pad 22 [/8. BM83 and USB service port/USB_VBUS] of U13 on F.Cu",
                     "pos": {
                         "x": 157.75,
                         "y": 77.1
@@ -7968,7 +7968,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "PTH pad 5 [/3. Złącza, CDC, Rem-C i TEL-MUTE/CDC_DATA_TO_RADIO] of X1",
+                    "description": "PTH pad 5 [/3. Connectors, CDC, Rem-C and TEL-MUTE/CDC_DATA_TO_RADIO] of X1",
                     "pos": {
                         "x": 135.0,
                         "y": 115.4
@@ -7976,7 +7976,7 @@
                     "uuid": "96698a12-910d-4f26-84ff-17c0102b2d8b"
                 },
                 {
-                    "description": "Pad 1 [/3. Złącza, CDC, Rem-C i TEL-MUTE/CDC_DATA_TO_RADIO] of D6 on F.Cu",
+                    "description": "Pad 1 [/3. Connectors, CDC, Rem-C and TEL-MUTE/CDC_DATA_TO_RADIO] of D6 on F.Cu",
                     "pos": {
                         "x": 135.0,
                         "y": 110.051
@@ -7991,7 +7991,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/3. Złącza, CDC, Rem-C i TEL-MUTE/CDC_DATA_TO_RADIO] of D6 on F.Cu",
+                    "description": "Pad 1 [/3. Connectors, CDC, Rem-C and TEL-MUTE/CDC_DATA_TO_RADIO] of D6 on F.Cu",
                     "pos": {
                         "x": 135.0,
                         "y": 110.051
@@ -7999,7 +7999,7 @@
                     "uuid": "206ab0e7-5cad-41fd-9564-cf1cfad40a6b"
                 },
                 {
-                    "description": "Pad 2 [/3. Złącza, CDC, Rem-C i TEL-MUTE/CDC_DATA_TO_RADIO] of R14 on F.Cu",
+                    "description": "Pad 2 [/3. Connectors, CDC, Rem-C and TEL-MUTE/CDC_DATA_TO_RADIO] of R14 on F.Cu",
                     "pos": {
                         "x": 118.763,
                         "y": 95.973
@@ -8014,7 +8014,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "PTH pad 13 [/3. Złącza, CDC, Rem-C i TEL-MUTE/CDC_DATA_FROM_RADIO] of X1",
+                    "description": "PTH pad 13 [/3. Connectors, CDC, Rem-C and TEL-MUTE/CDC_DATA_FROM_RADIO] of X1",
                     "pos": {
                         "x": 135.0,
                         "y": 112.4
@@ -8022,7 +8022,7 @@
                     "uuid": "d1075dfa-4b51-4e12-bfd3-49cf10bf4105"
                 },
                 {
-                    "description": "Pad 1 [/3. Złącza, CDC, Rem-C i TEL-MUTE/CDC_DATA_FROM_RADIO] of D7 on F.Cu",
+                    "description": "Pad 1 [/3. Connectors, CDC, Rem-C and TEL-MUTE/CDC_DATA_FROM_RADIO] of D7 on F.Cu",
                     "pos": {
                         "x": 131.148,
                         "y": 106.131
@@ -8037,7 +8037,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/3. Złącza, CDC, Rem-C i TEL-MUTE/CDC_DATA_FROM_RADIO] of D7 on F.Cu",
+                    "description": "Pad 1 [/3. Connectors, CDC, Rem-C and TEL-MUTE/CDC_DATA_FROM_RADIO] of D7 on F.Cu",
                     "pos": {
                         "x": 131.148,
                         "y": 106.131
@@ -8045,7 +8045,7 @@
                     "uuid": "2266796d-1f4a-450e-bbb0-6f960e4da759"
                 },
                 {
-                    "description": "Pad 1 [/3. Złącza, CDC, Rem-C i TEL-MUTE/CDC_DATA_FROM_RADIO] of R15 on F.Cu",
+                    "description": "Pad 1 [/3. Connectors, CDC, Rem-C and TEL-MUTE/CDC_DATA_FROM_RADIO] of R15 on F.Cu",
                     "pos": {
                         "x": 117.112,
                         "y": 97.684
@@ -8060,7 +8060,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/3. Złącza, CDC, Rem-C i TEL-MUTE/RADIO_TEL_MUTE] of D10 on F.Cu",
+                    "description": "Pad 1 [/3. Connectors, CDC, Rem-C and TEL-MUTE/RADIO_TEL_MUTE] of D10 on F.Cu",
                     "pos": {
                         "x": 130.3,
                         "y": 110.05
@@ -8068,7 +8068,7 @@
                     "uuid": "10da861a-6ef3-4f4c-bd93-c1e03120120b"
                 },
                 {
-                    "description": "PTH pad 15 [/3. Złącza, CDC, Rem-C i TEL-MUTE/RADIO_TEL_MUTE] of X1",
+                    "description": "PTH pad 15 [/3. Connectors, CDC, Rem-C and TEL-MUTE/RADIO_TEL_MUTE] of X1",
                     "pos": {
                         "x": 129.0,
                         "y": 112.4
@@ -8083,7 +8083,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 3 [/3. Złącza, CDC, Rem-C i TEL-MUTE/RADIO_TEL_MUTE] of Q3 on F.Cu",
+                    "description": "Pad 3 [/3. Connectors, CDC, Rem-C and TEL-MUTE/RADIO_TEL_MUTE] of Q3 on F.Cu",
                     "pos": {
                         "x": 135.2005,
                         "y": 105.466
@@ -8091,7 +8091,7 @@
                     "uuid": "15b17902-a0dd-415f-a6bc-947f340fd018"
                 },
                 {
-                    "description": "Pad 1 [/3. Złącza, CDC, Rem-C i TEL-MUTE/RADIO_TEL_MUTE] of D10 on F.Cu",
+                    "description": "Pad 1 [/3. Connectors, CDC, Rem-C and TEL-MUTE/RADIO_TEL_MUTE] of D10 on F.Cu",
                     "pos": {
                         "x": 130.3,
                         "y": 110.05
@@ -8244,7 +8244,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/5. Izolacja zasilania i sygnałów/12V_ISO] of C25 on F.Cu",
+                    "description": "Pad 1 [/5. Power and signal isolation/12V_ISO] of C25 on F.Cu",
                     "pos": {
                         "x": 144.335,
                         "y": 88.442
@@ -8252,7 +8252,7 @@
                     "uuid": "96df8707-0330-4dec-a564-5e86520c7dd6"
                 },
                 {
-                    "description": "PTH pad 4 [/5. Izolacja zasilania i sygnałów/12V_ISO] of PS1",
+                    "description": "PTH pad 4 [/5. Power and signal isolation/12V_ISO] of PS1",
                     "pos": {
                         "x": 140.824999,
                         "y": 89.86
@@ -8267,7 +8267,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/5. Izolacja zasilania i sygnałów/12V_ISO] of U17 on F.Cu",
+                    "description": "Pad 1 [/5. Power and signal isolation/12V_ISO] of U17 on F.Cu",
                     "pos": {
                         "x": 148.144,
                         "y": 88.235
@@ -8275,7 +8275,7 @@
                     "uuid": "4626c0ea-8130-435d-8c73-d019db14f803"
                 },
                 {
-                    "description": "Pad 1 [/5. Izolacja zasilania i sygnałów/12V_ISO] of C25 on F.Cu",
+                    "description": "Pad 1 [/5. Power and signal isolation/12V_ISO] of C25 on F.Cu",
                     "pos": {
                         "x": 144.335,
                         "y": 88.442
@@ -8290,7 +8290,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "PTH pad 4 [/5. Izolacja zasilania i sygnałów/12V_ISO] of PS1",
+                    "description": "PTH pad 4 [/5. Power and signal isolation/12V_ISO] of PS1",
                     "pos": {
                         "x": 140.824999,
                         "y": 89.86
@@ -8298,7 +8298,7 @@
                     "uuid": "de6f74bd-0add-4ca8-847d-bc912f0cef54"
                 },
                 {
-                    "description": "Pad 1 [/5. Izolacja zasilania i sygnałów/12V_ISO] of C27 on F.Cu",
+                    "description": "Pad 1 [/5. Power and signal isolation/12V_ISO] of C27 on F.Cu",
                     "pos": {
                         "x": 141.075,
                         "y": 94.097
@@ -8313,7 +8313,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/5. Izolacja zasilania i sygnałów/12V_ISO] of C27 on F.Cu",
+                    "description": "Pad 1 [/5. Power and signal isolation/12V_ISO] of C27 on F.Cu",
                     "pos": {
                         "x": 141.075,
                         "y": 94.097
@@ -8321,7 +8321,7 @@
                     "uuid": "cbce38ef-0d59-47b7-bc18-ed74d1824f5a"
                 },
                 {
-                    "description": "Pad 1 [/5. Izolacja zasilania i sygnałów/12V_ISO] of U9 on F.Cu",
+                    "description": "Pad 1 [/5. Power and signal isolation/12V_ISO] of U9 on F.Cu",
                     "pos": {
                         "x": 143.719,
                         "y": 99.535
@@ -8405,7 +8405,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/7. Mikrofon Audi i wejście MIC1/VREF_4V] of R60 on F.Cu",
+                    "description": "Pad 1 [/7. Audi microphone and MIC1 input/VREF_4V] of R60 on F.Cu",
                     "pos": {
                         "x": 162.987,
                         "y": 106.844
@@ -8413,7 +8413,7 @@
                     "uuid": "2db1c092-493e-46f6-bf97-aa8cbd6aeb50"
                 },
                 {
-                    "description": "Pad 2 [/7. Mikrofon Audi i wejście MIC1/VREF_4V] of R59 on F.Cu",
+                    "description": "Pad 2 [/7. Audi microphone and MIC1 input/VREF_4V] of R59 on F.Cu",
                     "pos": {
                         "x": 164.637,
                         "y": 105.144
@@ -8428,7 +8428,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/7. Mikrofon Audi i wejście MIC1/VREF_4V] of R59 on F.Cu",
+                    "description": "Pad 2 [/7. Audi microphone and MIC1 input/VREF_4V] of R59 on F.Cu",
                     "pos": {
                         "x": 164.637,
                         "y": 105.144
@@ -8436,7 +8436,7 @@
                     "uuid": "0a064e42-ff11-44b7-a79d-09ca9c8f6426"
                 },
                 {
-                    "description": "Pad 3 [/7. Mikrofon Audi i wejście MIC1/VREF_4V] of U16 on F.Cu",
+                    "description": "Pad 3 [/7. Audi microphone and MIC1 input/VREF_4V] of U16 on F.Cu",
                     "pos": {
                         "x": 164.953,
                         "y": 102.11
@@ -8451,7 +8451,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/7. Mikrofon Audi i wejście MIC1/VREF_4V] of R60 on F.Cu",
+                    "description": "Pad 1 [/7. Audi microphone and MIC1 input/VREF_4V] of R60 on F.Cu",
                     "pos": {
                         "x": 162.987,
                         "y": 106.844
@@ -8459,7 +8459,7 @@
                     "uuid": "2db1c092-493e-46f6-bf97-aa8cbd6aeb50"
                 },
                 {
-                    "description": "Pad 1 [/7. Mikrofon Audi i wejście MIC1/VREF_4V] of C57 on F.Cu",
+                    "description": "Pad 1 [/7. Audi microphone and MIC1 input/VREF_4V] of C57 on F.Cu",
                     "pos": {
                         "x": 163.255,
                         "y": 111.982
@@ -8474,7 +8474,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/7. Mikrofon Audi i wejście MIC1/VREF_4V] of R59 on F.Cu",
+                    "description": "Pad 2 [/7. Audi microphone and MIC1 input/VREF_4V] of R59 on F.Cu",
                     "pos": {
                         "x": 164.637,
                         "y": 105.144
@@ -8482,7 +8482,7 @@
                     "uuid": "0a064e42-ff11-44b7-a79d-09ca9c8f6426"
                 },
                 {
-                    "description": "Pad 2 [/7. Mikrofon Audi i wejście MIC1/VREF_4V] of C54 on F.Cu",
+                    "description": "Pad 2 [/7. Audi microphone and MIC1 input/VREF_4V] of C54 on F.Cu",
                     "pos": {
                         "x": 173.643,
                         "y": 104.626
@@ -8566,7 +8566,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/3. Złącza, CDC, Rem-C i TEL-MUTE/REMC_SW] of D8 on F.Cu",
+                    "description": "Pad 1 [/3. Connectors, CDC, Rem-C and TEL-MUTE/REMC_SW] of D8 on F.Cu",
                     "pos": {
                         "x": 114.366,
                         "y": 110.063
@@ -8574,7 +8574,7 @@
                     "uuid": "3599f1d7-84d4-4d0b-ac8f-7bef6d92e471"
                 },
                 {
-                    "description": "PTH pad 3 [/3. Złącza, CDC, Rem-C i TEL-MUTE/REMC_SW] of X2",
+                    "description": "PTH pad 3 [/3. Connectors, CDC, Rem-C and TEL-MUTE/REMC_SW] of X2",
                     "pos": {
                         "x": 109.0,
                         "y": 112.4
@@ -8589,7 +8589,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/3. Złącza, CDC, Rem-C i TEL-MUTE/REMC_SW] of JP2 on F.Cu",
+                    "description": "Pad 2 [/3. Connectors, CDC, Rem-C and TEL-MUTE/REMC_SW] of JP2 on F.Cu",
                     "pos": {
                         "x": 118.6,
                         "y": 117.0
@@ -8597,7 +8597,7 @@
                     "uuid": "9cc070c5-e559-46c9-bcde-46ca1658d3a3"
                 },
                 {
-                    "description": "Pad 1 [/3. Złącza, CDC, Rem-C i TEL-MUTE/REMC_SW] of D8 on F.Cu",
+                    "description": "Pad 1 [/3. Connectors, CDC, Rem-C and TEL-MUTE/REMC_SW] of D8 on F.Cu",
                     "pos": {
                         "x": 114.366,
                         "y": 110.063
@@ -8727,7 +8727,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/2. ESP32 i programowanie/ESP_IO0] of SW2 on F.Cu",
+                    "description": "Pad 1 [/2. ESP32 and programming/ESP_IO0] of SW2 on F.Cu",
                     "pos": {
                         "x": 115.808999,
                         "y": 76.2
@@ -8735,7 +8735,7 @@
                     "uuid": "fb7e640b-e58d-406e-b624-e9847f7f9b68"
                 },
                 {
-                    "description": "Pad 2 [/2. ESP32 i programowanie/ESP_IO0] of R11 on F.Cu",
+                    "description": "Pad 2 [/2. ESP32 and programming/ESP_IO0] of R11 on F.Cu",
                     "pos": {
                         "x": 119.449,
                         "y": 75.66
@@ -8750,7 +8750,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/2. ESP32 i programowanie/ESP_IO0] of R11 on F.Cu",
+                    "description": "Pad 2 [/2. ESP32 and programming/ESP_IO0] of R11 on F.Cu",
                     "pos": {
                         "x": 119.449,
                         "y": 75.66
@@ -8758,7 +8758,7 @@
                     "uuid": "cfdc05ed-7d57-40d0-a63e-f1f4bca9593c"
                 },
                 {
-                    "description": "Pad 25 [/2. ESP32 i programowanie/ESP_IO0] of U3 on F.Cu",
+                    "description": "Pad 25 [/2. ESP32 and programming/ESP_IO0] of U3 on F.Cu",
                     "pos": {
                         "x": 123.08,
                         "y": 72.44
@@ -8773,7 +8773,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/2. ESP32 i programowanie/ESP_IO0] of SW2 on F.Cu",
+                    "description": "Pad 1 [/2. ESP32 and programming/ESP_IO0] of SW2 on F.Cu",
                     "pos": {
                         "x": 109.508999,
                         "y": 76.2
@@ -8781,7 +8781,7 @@
                     "uuid": "505c799c-d040-4489-b502-184e21fbb75b"
                 },
                 {
-                    "description": "Pad 1 [/2. ESP32 i programowanie/ESP_IO0] of SW2 on F.Cu",
+                    "description": "Pad 1 [/2. ESP32 and programming/ESP_IO0] of SW2 on F.Cu",
                     "pos": {
                         "x": 115.808999,
                         "y": 76.2
@@ -9072,7 +9072,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 4 [/4. TWAI i transceiver TJA1055T/CAN_ERR5] of U8 on F.Cu",
+                    "description": "Pad 4 [/4. TWAI and TJA1055T transceiver/CAN_ERR5] of U8 on F.Cu",
                     "pos": {
                         "x": 108.298,
                         "y": 104.284
@@ -9080,7 +9080,7 @@
                     "uuid": "529e5316-3bb7-402f-b068-4d2443cea6ab"
                 },
                 {
-                    "description": "Pad 2 [/4. TWAI i transceiver TJA1055T/CAN_ERR5] of R26 on F.Cu",
+                    "description": "Pad 2 [/4. TWAI and TJA1055T transceiver/CAN_ERR5] of R26 on F.Cu",
                     "pos": {
                         "x": 112.21,
                         "y": 101.918
@@ -9095,7 +9095,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 12 [/4. TWAI i transceiver TJA1055T/CAN_ERR5] of U5 on F.Cu",
+                    "description": "Pad 12 [/4. TWAI and TJA1055T transceiver/CAN_ERR5] of U5 on F.Cu",
                     "pos": {
                         "x": 101.73,
                         "y": 93.244
@@ -9103,7 +9103,7 @@
                     "uuid": "daa8c296-c1dc-4892-a058-e23ecedf6cf5"
                 },
                 {
-                    "description": "Pad 4 [/4. TWAI i transceiver TJA1055T/CAN_ERR5] of U8 on F.Cu",
+                    "description": "Pad 4 [/4. TWAI and TJA1055T transceiver/CAN_ERR5] of U8 on F.Cu",
                     "pos": {
                         "x": 108.298,
                         "y": 104.284
@@ -9256,7 +9256,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/1. Zasilanie i pomiar napięć/EN_FEED] of R2 on F.Cu",
+                    "description": "Pad 2 [/1. Power and voltage sensing/EN_FEED] of R2 on F.Cu",
                     "pos": {
                         "x": 122.916,
                         "y": 86.565
@@ -9264,7 +9264,7 @@
                     "uuid": "a4088a43-fe22-4b65-9ced-db6967279a54"
                 },
                 {
-                    "description": "Pad 3 [/1. Zasilanie i pomiar napięć/EN_FEED] of Q5 on F.Cu",
+                    "description": "Pad 3 [/1. Power and voltage sensing/EN_FEED] of Q5 on F.Cu",
                     "pos": {
                         "x": 126.8875,
                         "y": 88.985
@@ -9279,7 +9279,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 3 [/1. Zasilanie i pomiar napięć/EN_FEED] of Q6 on F.Cu",
+                    "description": "Pad 3 [/1. Power and voltage sensing/EN_FEED] of Q6 on F.Cu",
                     "pos": {
                         "x": 126.8875,
                         "y": 84.059
@@ -9287,7 +9287,7 @@
                     "uuid": "7b0897e5-74b5-4d0b-98ba-1d9e102611ee"
                 },
                 {
-                    "description": "Pad 2 [/1. Zasilanie i pomiar napięć/EN_FEED] of R2 on F.Cu",
+                    "description": "Pad 2 [/1. Power and voltage sensing/EN_FEED] of R2 on F.Cu",
                     "pos": {
                         "x": 122.916,
                         "y": 86.565
@@ -9302,7 +9302,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/2. ESP32 i programowanie/ESP_EN] of R10 on F.Cu",
+                    "description": "Pad 2 [/2. ESP32 and programming/ESP_EN] of R10 on F.Cu",
                     "pos": {
                         "x": 103.275,
                         "y": 64.0
@@ -9310,7 +9310,7 @@
                     "uuid": "31a0f4d6-c681-419b-aa83-1d99d059d333"
                 },
                 {
-                    "description": "Pad 1 [/2. ESP32 i programowanie/ESP_EN] of C13 on F.Cu",
+                    "description": "Pad 1 [/2. ESP32 and programming/ESP_EN] of C13 on F.Cu",
                     "pos": {
                         "x": 101.675,
                         "y": 61.8
@@ -9325,7 +9325,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 3 [/2. ESP32 i programowanie/ESP_EN] of U3 on F.Cu",
+                    "description": "Pad 3 [/2. ESP32 and programming/ESP_EN] of U3 on F.Cu",
                     "pos": {
                         "x": 105.58,
                         "y": 58.47
@@ -9333,7 +9333,7 @@
                     "uuid": "9ca454b7-aac6-48f6-b29c-76655506cd9f"
                 },
                 {
-                    "description": "Pad 1 [/2. ESP32 i programowanie/ESP_EN] of C13 on F.Cu",
+                    "description": "Pad 1 [/2. ESP32 and programming/ESP_EN] of C13 on F.Cu",
                     "pos": {
                         "x": 101.675,
                         "y": 61.8
@@ -9348,7 +9348,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/2. ESP32 i programowanie/ESP_EN] of SW1 on F.Cu",
+                    "description": "Pad 1 [/2. ESP32 and programming/ESP_EN] of SW1 on F.Cu",
                     "pos": {
                         "x": 100.35,
                         "y": 76.2
@@ -9356,7 +9356,7 @@
                     "uuid": "1dcf10c0-d044-41a9-baaa-62b6a794e8ce"
                 },
                 {
-                    "description": "Pad 1 [/2. ESP32 i programowanie/ESP_EN] of SW1 on F.Cu",
+                    "description": "Pad 1 [/2. ESP32 and programming/ESP_EN] of SW1 on F.Cu",
                     "pos": {
                         "x": 106.65,
                         "y": 76.2
@@ -9371,7 +9371,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/2. ESP32 i programowanie/ESP_EN] of R10 on F.Cu",
+                    "description": "Pad 2 [/2. ESP32 and programming/ESP_EN] of R10 on F.Cu",
                     "pos": {
                         "x": 103.275,
                         "y": 64.0
@@ -9379,7 +9379,7 @@
                     "uuid": "31a0f4d6-c681-419b-aa83-1d99d059d333"
                 },
                 {
-                    "description": "Pad 1 [/2. ESP32 i programowanie/ESP_EN] of SW1 on F.Cu",
+                    "description": "Pad 1 [/2. ESP32 and programming/ESP_EN] of SW1 on F.Cu",
                     "pos": {
                         "x": 100.35,
                         "y": 76.2
@@ -9578,7 +9578,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/2. ESP32 i programowanie/LED_STATUS] of R12 on F.Cu",
+                    "description": "Pad 1 [/2. ESP32 and programming/LED_STATUS] of R12 on F.Cu",
                     "pos": {
                         "x": 117.799,
                         "y": 79.52
@@ -9586,7 +9586,7 @@
                     "uuid": "fc5f2b0f-7ccc-422c-ab70-45ade08c5903"
                 },
                 {
-                    "description": "Pad 24 [/2. ESP32 i programowanie/LED_STATUS] of U3 on F.Cu",
+                    "description": "Pad 24 [/2. ESP32 and programming/LED_STATUS] of U3 on F.Cu",
                     "pos": {
                         "x": 120.05,
                         "y": 73.69
@@ -9854,7 +9854,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/8. BM83 i port serwisowy USB/SYS_CFG] of JP6 on F.Cu",
+                    "description": "Pad 1 [/8. BM83 and USB service port/SYS_CFG] of JP6 on F.Cu",
                     "pos": {
                         "x": 156.25,
                         "y": 83.2
@@ -9862,7 +9862,7 @@
                     "uuid": "bfbe6908-df2f-4bef-9f22-e7fc082e2516"
                 },
                 {
-                    "description": "Pad 31 [/8. BM83 i port serwisowy USB/SYS_CFG] of U13 on F.Cu",
+                    "description": "Pad 31 [/8. BM83 and USB service port/SYS_CFG] of U13 on F.Cu",
                     "pos": {
                         "x": 168.5,
                         "y": 75.45
@@ -9877,7 +9877,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 1 [/3. Złącza, CDC, Rem-C i TEL-MUTE/REMC_IN] of R16 on F.Cu",
+                    "description": "Pad 1 [/3. Connectors, CDC, Rem-C and TEL-MUTE/REMC_IN] of R16 on F.Cu",
                     "pos": {
                         "x": 99.365,
                         "y": 116.405
@@ -9885,7 +9885,7 @@
                     "uuid": "b3d1e64e-7eab-434f-8f21-dd41a9ccdb3a"
                 },
                 {
-                    "description": "Pad 2 [/3. Złącza, CDC, Rem-C i TEL-MUTE/REMC_IN] of R17 on F.Cu",
+                    "description": "Pad 2 [/3. Connectors, CDC, Rem-C and TEL-MUTE/REMC_IN] of R17 on F.Cu",
                     "pos": {
                         "x": 101.015,
                         "y": 118.125
@@ -9900,7 +9900,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/3. Złącza, CDC, Rem-C i TEL-MUTE/REMC_IN] of R17 on F.Cu",
+                    "description": "Pad 2 [/3. Connectors, CDC, Rem-C and TEL-MUTE/REMC_IN] of R17 on F.Cu",
                     "pos": {
                         "x": 101.015,
                         "y": 118.125
@@ -9908,7 +9908,7 @@
                     "uuid": "06c42848-10a5-45af-bed3-fdb41919eb56"
                 },
                 {
-                    "description": "Pad 1 [/3. Złącza, CDC, Rem-C i TEL-MUTE/REMC_IN] of JP2 on F.Cu",
+                    "description": "Pad 1 [/3. Connectors, CDC, Rem-C and TEL-MUTE/REMC_IN] of JP2 on F.Cu",
                     "pos": {
                         "x": 117.3,
                         "y": 117.0
@@ -9946,7 +9946,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 9 [/4. TWAI i transceiver TJA1055T/CAN_RX5] of U5 on F.Cu",
+                    "description": "Pad 9 [/4. TWAI and TJA1055T transceiver/CAN_RX5] of U5 on F.Cu",
                     "pos": {
                         "x": 105.54,
                         "y": 93.244
@@ -9954,7 +9954,7 @@
                     "uuid": "4558b064-a1e7-48cf-b2b4-df4ed2c4fdd9"
                 },
                 {
-                    "description": "Pad 3 [/4. TWAI i transceiver TJA1055T/CAN_RX5] of U8 on F.Cu",
+                    "description": "Pad 3 [/4. TWAI and TJA1055T transceiver/CAN_RX5] of U8 on F.Cu",
                     "pos": {
                         "x": 109.568,
                         "y": 104.284
@@ -10038,7 +10038,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 2 [/4. TWAI i transceiver TJA1055T/CAN_TX5] of U8 on F.Cu",
+                    "description": "Pad 2 [/4. TWAI and TJA1055T transceiver/CAN_TX5] of U8 on F.Cu",
                     "pos": {
                         "x": 110.838,
                         "y": 104.284
@@ -10046,7 +10046,7 @@
                     "uuid": "8774520d-2105-42b9-899b-78c29e220136"
                 },
                 {
-                    "description": "Pad 14 [/4. TWAI i transceiver TJA1055T/CAN_TX5] of U4 on F.Cu",
+                    "description": "Pad 14 [/4. TWAI and TJA1055T transceiver/CAN_TX5] of U4 on F.Cu",
                     "pos": {
                         "x": 111.732,
                         "y": 99.9505
@@ -10061,7 +10061,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 5 [/4. TWAI i transceiver TJA1055T/CAN_STB5] of U8 on F.Cu",
+                    "description": "Pad 5 [/4. TWAI and TJA1055T transceiver/CAN_STB5] of U8 on F.Cu",
                     "pos": {
                         "x": 107.028,
                         "y": 104.284
@@ -10069,7 +10069,7 @@
                     "uuid": "2c00a137-24ae-41b8-ac75-57931271ec79"
                 },
                 {
-                    "description": "Pad 16 [/4. TWAI i transceiver TJA1055T/CAN_STB5] of U4 on F.Cu",
+                    "description": "Pad 16 [/4. TWAI and TJA1055T transceiver/CAN_STB5] of U4 on F.Cu",
                     "pos": {
                         "x": 113.032,
                         "y": 99.9505
@@ -10084,7 +10084,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad 6 [/4. TWAI i transceiver TJA1055T/CAN_EN5] of U8 on F.Cu",
+                    "description": "Pad 6 [/4. TWAI and TJA1055T transceiver/CAN_EN5] of U8 on F.Cu",
                     "pos": {
                         "x": 105.758,
                         "y": 104.284
@@ -10092,7 +10092,7 @@
                     "uuid": "c333bab1-d403-4b33-b7b9-e2484ba7a341"
                 },
                 {
-                    "description": "Pad 15 [/4. TWAI i transceiver TJA1055T/CAN_EN5] of U4 on F.Cu",
+                    "description": "Pad 15 [/4. TWAI and TJA1055T transceiver/CAN_EN5] of U4 on F.Cu",
                     "pos": {
                         "x": 112.382,
                         "y": 99.9505

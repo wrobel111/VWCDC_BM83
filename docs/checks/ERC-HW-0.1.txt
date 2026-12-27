@@ -1,21 +1,21 @@
-ERC report (2026-12-27T21:13:29+0100, Encoding UTF8)
+ERC report (2026-12-27T21:25:14+0100, Encoding UTF8)
 
 ***** Sheet /
 
-***** Sheet /1. Zasilanie i pomiar napięć/
+***** Sheet /1. Power and voltage sensing/
 
-***** Sheet /2. ESP32 i programowanie/
+***** Sheet /2. ESP32 and programming/
 
-***** Sheet /3. Złącza, CDC, Rem-C i TEL-MUTE/
+***** Sheet /3. Connectors, CDC, Rem-C and TEL-MUTE/
 
-***** Sheet /4. TWAI i transceiver TJA1055T/
+***** Sheet /4. TWAI and TJA1055T transceiver/
 
-***** Sheet /5. Izolacja zasilania i sygnałów/
+***** Sheet /5. Power and signal isolation/
 
-***** Sheet /6. Wyjścia audio CDC i TEL/
+***** Sheet /6. CDC and TEL audio outputs/
 
-***** Sheet /7. Mikrofon Audi i wejście MIC1/
+***** Sheet /7. Audi microphone and MIC1 input/
 
-***** Sheet /8. BM83 i port serwisowy USB/
+***** Sheet /8. BM83 and USB service port/
 
  ** ERC messages: 0  Errors 0  Warnings 0

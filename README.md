@@ -1,38 +1,42 @@
 # VWCDC_BM83
 
-Emulator zmieniarki CD dla radia Audi Concert. ESP32 wymienia z radiem ramki CDC. Projekt płytki przewiduje moduł Bluetooth Microchip BM83, tor mikrofonowy, wyjścia audio i interfejs CAN.
+**ESP32-based CD Changer Emulator with Bluetooth Audio and Hands-Free Support**
 
-[**Schemat PDF**](docs/Audi-CDC-BT-HW-0.1-schemat.pdf) · [**Plan PCB i wydruk 1∶1**](docs/Audi-CDC-BT-HW-0.1-PCB-85x70.pdf) · [**BOM**](manufacturing/BOM/Audi-CDC-BT-HW-0.1-BOM.xlsx) · [**GPIO**](docs/GPIO-HW-0.1-0603.csv) · [**Złącza**](docs/Zlacza-HW-0.1-0603.csv)
+VWCDC_BM83 lets an ESP32 exchange CD changer (CDC) commands and status frames with an Audi Concert head unit. The board design adds a Microchip BM83 Bluetooth module, stereo playback, a hands-free microphone path and low-speed CAN.
 
-## Stan projektu
+[**Schematic**](docs/VWCDC_BM83-HW-0.1-schematic.pdf) · [**PCB placement and 1:1 template**](docs/VWCDC_BM83-HW-0.1-PCB-85x70.pdf) · [**BOM**](manufacturing/BOM/VWCDC_BM83-HW-0.1-BOM.xlsx) · [**GPIO**](docs/GPIO-HW-0.1-0603.csv) · [**Connector pinouts**](docs/Connectors-HW-0.1-0603.csv)
 
-| Część | Wersja | Stan |
+## Project status
+
+| Component | Version | What works and what remains |
 |---|---|---|
-| [Elektronika](hardware/) | HW 0.1 | KiCad 9, 85 × 70 mm, cztery warstwy, 192 elementy. Rozmieszczenie przed trasowaniem. |
-| [Firmware CDC](firmware/src/main.cpp) | FW 1.2 | Obsługa protokołu zmieniarki na ESP32. Integracja z BM83, CAN i zasilaniem płytki pozostaje do wykonania. |
-| [Podtrzymanie zasilania](firmware/PowerHold/) i [wyzwalanie OTA](firmware/OTA/) | Próby | Osobny szkic i testy. Detektor OTA rozpoznaje żądanie aktualizacji. Serwer aktualizacji pozostaje do napisania. |
+| [Hardware](hardware/) | HW 0.1 | KiCad 9, 85 × 70 mm, four layers, 192 components placed. Routing and mechanical checks remain. |
+| [CDC firmware](firmware/src/main.cpp) | FW 1.2 | The ESP32 handles the changer protocol. BM83 control, hands-free audio switching, CAN and power hold still require integration. |
+| [Power hold](firmware/PowerHold/) and [OTA triggers](firmware/OTA/) | Bench tests | Separate sketch and host tests. The trigger detector recognizes update requests. The updater itself is pending. |
 
-**Płytka nie jest gotowa do produkcji.** Zostało 440 połączeń do poprowadzenia, wylewki i weryfikacja mechaniczna. [Raporty ERC i DRC](docs/checks/) dotyczą etapu rozmieszczenia. [Pliki BOM i SMT](manufacturing/BOM/) służą do planowania montażu.
+**Do not order the board yet.** The layout has 440 unrouted connections and no copper pours. The [ERC and DRC reports](docs/checks/) cover the placement stage. Use the [assembly files](manufacturing/BOM/) for planning and quotations.
 
-## Otwieranie projektu
+Hardware and firmware are versioned independently. The tag formats are `hw-v0.1` and `fw-v1.2`. HW 0.1 corresponds to the former 3.9.3 design with the 85 × 70 mm layout.
 
-Pobierz całe repozytorium i otwórz [hardware/audi-cdc-bt.kicad_pro](hardware/audi-cdc-bt.kicad_pro) w KiCadzie 9. Zachowaj podkatalogi bibliotek. [Opis sprzętu](hardware/README.md) zawiera ustawienia zworek, procedury serwisowe i zmiany w wiązce. W rewizji HW 0.1 sygnał TEL-MUTE jest na X1.15.
+## Open the hardware
 
-## Budowanie firmware
+Clone or download the whole repository. Open [hardware/vwcdc_bm83.kicad_pro](hardware/vwcdc_bm83.kicad_pro) in KiCad 9 with the local libraries in place. The [hardware guide](hardware/README.md) covers jumper settings, programming, service procedures and wiring changes. **Check the harness first.** HW 0.1 uses X1.15 for TEL-MUTE and X2.4 for REMC_OUT.
 
-W PlatformIO otwórz katalog `firmware/` lub główny katalog repozytorium. Obie konfiguracje korzystają z [tych samych ustawień](firmware/platformio.ini).
+## Build the firmware
+
+Open the repository root or `firmware/` in PlatformIO. Both use [the same board settings](firmware/platformio.ini).
 
 ```sh
 pio run -e az-delivery-devkit-v4
 ```
 
-Kod CDC 1.2 korzysta ze sterownika `driver/rmt.h`. Dlatego konfiguracja przypina platformę `espressif32@6.12.0`. Przed przejściem na Arduino-ESP32 4 trzeba dostosować odbiór ramek RMT.
+FW 1.2 uses the legacy `driver/rmt.h` receiver. The build pins `espressif32@6.12.0` until the receiver is ported to the newer RMT API. The debug UART runs at 9600 baud. The [CDC logic analyzer captures](docs/measurements/) are sigrok sessions.
 
-Profil AZ-Delivery zakłada 4 MB flash. W projekcie PCB przewidziano ESP32-WROOM-32E-N8 z 8 MB. Przed integracją OTA trzeba dobrać układ partycji. Przed uruchomieniem programu na własnej PCB trzeba dostosować konfigurację SPI, sterowanie BM83 i podtrzymanie zasilania. W szczególności sprawdź GPIO19 (BM_RESET) i GPIO5 (SEL_CDC_N) używane przez projekt sprzętu. [Pomiary CDC](docs/measurements/) zapisano w formacie sesji sigrok.
+The AZ-Delivery development board profile assumes 4 MB of flash. HW 0.1 specifies an 8 MB ESP32-WROOM-32E-N8. Select an OTA partition layout before integrating updates. Before using this build on HW 0.1, review the SPI initialization. GPIO19 and GPIO5 serve as BM_RESET and SEL_CDC_N on this board. Implement BM83 and power-hold control before testing the full system.
 
-### Testy na komputerze
+### Run host tests
 
-W katalogu głównym repozytorium uruchom oba testy kompilatorem zgodnym z C++11.
+From the repository root, use a C++11 compiler to test ACC timing and the two OTA triggers.
 
 ```sh
 cd firmware
@@ -42,8 +46,8 @@ g++ -std=c++11 -Wall -Wextra -Werror OTA/test_trigger.cpp -o OTA/test_trigger
 ./OTA/test_trigger
 ```
 
-## Pochodzenie i licencja
+## Credits and licensing
 
-Firmware rozwija projekt [VWCDC Daniela Kerna](https://github.com/NullString1/VWCDC). Adaptację dla tego repozytorium prowadzi [wrobel111](https://github.com/wrobel111). Wcześniejsze implementacje protokołu obejmują [vwcdavr](https://github.com/tomaskovacik/vwcdavr) i [VAG CDC Faker](https://schuett.io/2013/09/avr-raspberry-pi-vw-beta-vag-cdc-faker/).
+The firmware builds on [Daniel Kern's VWCDC](https://github.com/NullString1/VWCDC), adapted by [wrobel111](https://github.com/wrobel111). Earlier implementations include [vwcdavr](https://github.com/tomaskovacik/vwcdavr) and [VAG CDC Faker](https://schuett.io/2013/09/avr-raspberry-pi-vw-beta-vag-cdc-faker/).
 
-[Licencja projektu GPL-3.0](LICENSE) · [Licencja bibliotek KiCad](hardware/Lib9/LICENSE.txt) · [Zgłoszenia](https://github.com/wrobel111/VWCDC_BM83/issues)
+[GPL-3.0](LICENSE) · [KiCad library license](hardware/Lib9/LICENSE.txt) · [Report an issue](https://github.com/wrobel111/VWCDC_BM83/issues)
