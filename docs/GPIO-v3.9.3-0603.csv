@@ -1,0 +1,27 @@
+﻿GPIO;Pin U3;Sieć;Funkcja
+0;25;ESP_IO0;BOOT przy resecie / OTA po 5 s w aplikacji
+1;35;PROG_TX;UART0 TX do J1.2
+2;24;LED_STATUS;LED D4
+3;34;PROG_RX;UART0 RX z J1.1
+4;26;CDC_RX;CDC RX z radia, RMT
+5;29;SEL_CDC_N;L wybiera CDC L i R, H wycisza. R75 do +3V3, pin strapping
+12;14;PWR_HOLD;H = podtrzymanie U1 przez Q6, L wymagane przy resecie
+13;16;REMC_TX;Rem-C TX przez Q2 i R20 do X2.4
+14;13;BM_MFB;MFB aktywne H
+15;23;NC;Rezerwa, pin strapping
+16;27;BT_RX;UART2 RX z BM83
+17;28;BT_TX;UART2 TX do BM83
+18;30;CDC_CLK_3V3;Zegar CDC
+19;31;BM_RESET;Reset BM83 aktywny H przez Q4
+21;33;TWAI_TX;TWAI TX
+22;36;CAN_EN_3V3;EN TJA1055T
+23;37;CDC_DATA_3V3;Dane CDC do radia
+25;10;NC;Wolne GPIO
+26;11;SEL_TEL_N;L wybiera TEL NF+, H wycisza. R67 do +3V3
+27;12;TEL_MUTE;H włącza Q3 i wymusza TEL-MUTE radia
+32;8;IGN_SENSE;ADC1, detekcja ACC i przybliżony pomiar (×5,7)
+33;9;CAN_STB_3V3;STB TJA1055T, H do pracy z EN = H
+34;6;REMC_RX;Rem-C RX z X2.3 przez JP2 1–2, R16 i U7
+35;7;BM_IND;Wejście z U11D. P0_0 BM83 przez U11.11, UART_TX_IND aktywne H w Host Mode
+36;4;TWAI_RX;TWAI RX
+39;5;CAN_ERR_3V3;ERR aktywne L

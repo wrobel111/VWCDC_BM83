@@ -1,0 +1,28 @@
+﻿Ref.;Parametry / typ;Montaż;1 PCB;5 PCB;LCSC;MPN;Producent;Footprint KiCad;Arkusz;Na schemacie;Uwagi
+C48;2.2n Y2 (DNP);DNP;0;0;;;;Capacitor_SMD:C_1812_4532Metric;5. Izolacja zasilania i sygnałów;2.2n Y2 (DNP);Opcja EMC, nie montować.
+C51;100n MKS;Do doboru;1;5;;;;Capacitor_SMD:C_1210_3225Metric;7. Mikrofon Audi i wejście MIC1;100n MKS;Pozycja wymagana. MKS 1210, kod i model do potwierdzenia przed zamówieniem.
+J1;UART 3V3;Ręcznie THT;1;5;C2937625;PZ254V-11-03P;XFCN;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;2. ESP32 i programowanie;UART 3V3;
+J2;USB SMD 2.54 mm;Pola PCB;0;0;;;;AudiCDC:USB_4Pads_P2.54mm;8. BM83 i port serwisowy USB;USB SMD 2.54 mm;Cztery pola pod przewód USB, bez pasty.
+J4;UART 3V3;Ręcznie THT;1;5;C2937625;PZ254V-11-03P;XFCN;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;8. BM83 i port serwisowy USB;UART 3V3;
+JP2;1–2 RX  /  2–3 obejście;Pola PCB;0;0;;;;Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm;3. Złącza, CDC, Rem-C i TEL-MUTE;1–2 RX  /  2–3 obejście;
+JP3;OEM: zwarty;Pola PCB;0;0;;;;Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm;7. Mikrofon Audi i wejście MIC1;OEM: zwarty;
+JP4;MIC: 1-2 OEM / 2-3 elektret;Pola PCB;0;0;;;;Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm;7. Mikrofon Audi i wejście MIC1;MIC: 1-2 OEM / 2-3 elektret;
+JP5;bias elektretu;Pola PCB;0;0;;;;Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm;7. Mikrofon Audi i wejście MIC1;bias elektretu;
+JP6;TEST;Pola PCB;0;0;;;;Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm;8. BM83 i port serwisowy USB;TEST;TEST. Zewrzyj do programowania BM83 przez UART.
+JP7;BAT;Pola PCB;0;0;;;;Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm;8. BM83 i port serwisowy USB;BAT;BAT. W trybie pracy zewrzyj ręcznie cyną. Bez mostka miedzianego.
+JP8;ISO EN;Pola PCB;0;0;;;;Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm;8. BM83 i port serwisowy USB;ISO EN;ISO EN. Zewrzyj na czas serwisu BM83.
+PS1;AM2S-0512SZ;Ręcznie;1;5;;AM2S-0512SZ;Aimtec;AudiCDC:AM2S-Z_SIP4;5. Izolacja zasilania i sygnałów;AM2S-0512SZ;Osobny zakup. Sprawdzić wysokość modułu i orientację SIP-4.
+R50;1M (DNP);DNP;0;0;;;;Resistor_SMD:R_0603_1608Metric;5. Izolacja zasilania i sygnałów;1M (DNP);Opcja EMC, nie montować.
+SW1;RESET;Ręcznie;1;5;C2886898;TL3342F160QG;E-Switch;Button_Switch_SMD:SW_SPST_TL3342;2. ESP32 i programowanie;RESET;
+SW2;BOOT;Ręcznie;1;5;C2886898;TL3342F160QG;E-Switch;Button_Switch_SMD:SW_SPST_TL3342;2. ESP32 i programowanie;BOOT;
+SW3;RESET BT;Ręcznie;1;5;C2886898;TL3342F160QG;E-Switch;Button_Switch_SMD:SW_SPST_TL3342;8. BM83 i port serwisowy USB;RESET BT;
+TP1;TestPoint;Pola PCB;0;0;;;;TestPoint:TestPoint_Pad_D1.5mm;7. Mikrofon Audi i wejście MIC1;TestPoint;
+TP2;TestPoint;Pola PCB;0;0;;;;TestPoint:TestPoint_Pad_D1.5mm;7. Mikrofon Audi i wejście MIC1;TestPoint;
+TP3;TestPoint;Pola PCB;0;0;;;;TestPoint:TestPoint_Pad_D1.5mm;7. Mikrofon Audi i wejście MIC1;TestPoint;
+TP4;TP_VBAT;Pola PCB;0;0;;;;TestPoint:TestPoint_Pad_D1.5mm;1. Zasilanie i pomiar napięć;TP_VBAT;
+U3;ESP32-WROOM-32E-N8;Ręcznie;1;5;C701342;ESP32-WROOM-32E-N8;Espressif Systems;AudiCDC:ESP32-WROOM-32E_Edge;2. ESP32 i programowanie;ESP32-WROOM-32E-N8;Ręcznie, 8 MB na OTA. Sprawdzić dostęp do pól i obrys anteny.
+U7;SN74LVC1G17;Ręcznie;1;5;C7836;SN74LVC1G17DBVR;Texas Instruments;Package_TO_SOT_SMD:SOT-23-5;3. Złącza, CDC, Rem-C i TEL-MUTE;SN74LVC1G17;Zachować wejście Schmitta. Sprawdzić dostępność przed zakupem.
+U8;TJA1055T/CM,118;Z zapasu;1;5;C2671670;TJA1055T/CM,118;NXP Semicon;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;4. TWAI i transceiver TJA1055T;TJA1055T/CM,118;Z własnego zapasu. Nie zamawiać.
+U13;BM83SM1-00AA;Ręcznie;1;5;C1558669;BM83SM1-00AA;Microchip Tech;RF_Module:Microchip_BM83;8. BM83 i port serwisowy USB;BM83SM1-00AA;Sprawdzić wersję firmware oraz montaż pól spodnich przed lutowaniem.
+X1;Micro-Fit 16p;Ręcznie THT;1;5;C277731;430451600;MOLEX;Connector_Molex:Molex_Micro-Fit_3.0_43045-1600_2x08_P3.00mm_Horizontal;3. Złącza, CDC, Rem-C i TEL-MUTE;Micro-Fit 16p;
+X2;Micro-Fit 4p;Ręcznie THT;1;5;C122413;430450400;MOLEX;Connector_Molex:Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal;3. Złącza, CDC, Rem-C i TEL-MUTE;Micro-Fit 4p;
