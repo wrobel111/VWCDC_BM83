@@ -26,6 +26,8 @@ W PlatformIO otwórz katalog `firmware/` lub główny katalog repozytorium. Obie
 pio run -e az-delivery-devkit-v4
 ```
 
+Kod CDC 1.2 korzysta ze sterownika `driver/rmt.h`. Dlatego konfiguracja przypina platformę `espressif32@6.12.0`. Przed przejściem na Arduino-ESP32 4 trzeba dostosować odbiór ramek RMT.
+
 Profil AZ-Delivery zakłada 4 MB flash. W projekcie PCB przewidziano ESP32-WROOM-32E-N8 z 8 MB. Przed integracją OTA trzeba dobrać układ partycji. Przed uruchomieniem programu na własnej PCB trzeba dostosować konfigurację SPI, sterowanie BM83 i podtrzymanie zasilania. W szczególności sprawdź GPIO19 (BM_RESET) i GPIO5 (SEL_CDC_N) używane przez projekt sprzętu. [Pomiary CDC](docs/measurements/) zapisano w formacie sesji sigrok.
 
 ### Testy na komputerze
