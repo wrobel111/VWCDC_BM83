@@ -7,6 +7,11 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "Audi CDC BT")
+		(date "2026-12-27")
+		(rev "HW 0.1")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" signal)
@@ -49668,7 +49673,7 @@
 			)
 		)
 	)
-	(gr_text "AUDI CDC BT    /    3.9.3    •    85 × 70 mm"
+	(gr_text "AUDI CDC BT    /    HW 0.1    •    85 × 70 mm"
 		(at 137.5 33 0)
 		(layer "Dwgs.User")
 		(uuid "b002faf6-5acb-46b0-aeb2-19194f57b250")

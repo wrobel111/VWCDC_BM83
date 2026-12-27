@@ -2,21 +2,21 @@
 
 Emulator zmieniarki CD dla radia Audi Concert. ESP32 wymienia z radiem ramki CDC. Projekt płytki przewiduje moduł Bluetooth Microchip BM83, tor mikrofonowy, wyjścia audio i interfejs CAN.
 
-[**Schemat PDF**](docs/Audi-CDC-BT-v3.9.3-schemat.pdf) · [**Plan PCB i wydruk 1∶1**](docs/Audi-CDC-BT-v3.9.3-PCB-85x70.pdf) · [**BOM**](manufacturing/BOM/Audi-CDC-BT-v3.9.3-BOM.xlsx) · [**GPIO**](docs/GPIO-v3.9.3-0603.csv) · [**Złącza**](docs/Zlacza-v3.9.3-0603.csv)
+[**Schemat PDF**](docs/Audi-CDC-BT-HW-0.1-schemat.pdf) · [**Plan PCB i wydruk 1∶1**](docs/Audi-CDC-BT-HW-0.1-PCB-85x70.pdf) · [**BOM**](manufacturing/BOM/Audi-CDC-BT-HW-0.1-BOM.xlsx) · [**GPIO**](docs/GPIO-HW-0.1-0603.csv) · [**Złącza**](docs/Zlacza-HW-0.1-0603.csv)
 
 ## Stan projektu
 
 | Część | Wersja | Stan |
 |---|---|---|
-| [Elektronika](hardware/) | 3.9.3 | KiCad 9, 85 × 70 mm, cztery warstwy, 192 elementy. Rozmieszczenie przed trasowaniem. |
-| [Firmware CDC](firmware/src/main.cpp) | 1.2 | Obsługa protokołu zmieniarki na ESP32. Integracja z BM83, CAN i zasilaniem płytki pozostaje do wykonania. |
+| [Elektronika](hardware/) | HW 0.1 | KiCad 9, 85 × 70 mm, cztery warstwy, 192 elementy. Rozmieszczenie przed trasowaniem. |
+| [Firmware CDC](firmware/src/main.cpp) | FW 1.2 | Obsługa protokołu zmieniarki na ESP32. Integracja z BM83, CAN i zasilaniem płytki pozostaje do wykonania. |
 | [Podtrzymanie zasilania](firmware/PowerHold/) i [wyzwalanie OTA](firmware/OTA/) | Próby | Osobny szkic i testy. Detektor OTA rozpoznaje żądanie aktualizacji. Serwer aktualizacji pozostaje do napisania. |
 
 **Płytka nie jest gotowa do produkcji.** Zostało 440 połączeń do poprowadzenia, wylewki i weryfikacja mechaniczna. [Raporty ERC i DRC](docs/checks/) dotyczą etapu rozmieszczenia. [Pliki BOM i SMT](manufacturing/BOM/) służą do planowania montażu.
 
 ## Otwieranie projektu
 
-Pobierz całe repozytorium i otwórz [hardware/audi-cdc-bt.kicad_pro](hardware/audi-cdc-bt.kicad_pro) w KiCadzie 9. Zachowaj podkatalogi bibliotek. [Opis sprzętu](hardware/README.md) zawiera ustawienia zworek, procedury serwisowe i zmiany w wiązce. W rewizji 3.9.3 sygnał TEL-MUTE jest na X1.15.
+Pobierz całe repozytorium i otwórz [hardware/audi-cdc-bt.kicad_pro](hardware/audi-cdc-bt.kicad_pro) w KiCadzie 9. Zachowaj podkatalogi bibliotek. [Opis sprzętu](hardware/README.md) zawiera ustawienia zworek, procedury serwisowe i zmiany w wiązce. W rewizji HW 0.1 sygnał TEL-MUTE jest na X1.15.
 
 ## Budowanie firmware
 

@@ -1,4 +1,4 @@
-# ESP32 • aktywacja trybu OTA w 3.9.3
+# ESP32 • aktywacja trybu OTA w HW 0.1
 
 ## Zakres
 

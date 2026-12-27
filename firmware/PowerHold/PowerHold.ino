@@ -1,4 +1,4 @@
-// Test stołowy 3.9.3. Odłącz USB, adaptery i radio. JP7 otwarta, JP8 zwarta, JP6 otwarta. Użyj zasilacza 12 V na X1.16 i steruj ACC na X1.14 względem X1.8.
+// Test stołowy dla HW 0.1. Odłącz USB, adaptery i radio. JP7 otwarta, JP8 zwarta, JP6 otwarta. Użyj zasilacza 12 V na X1.16 i steruj ACC na X1.14 względem X1.8.
 // Nie wgrywaj na jedyny egzemplarz bez zachowania docelowego firmware.
 #include <Arduino.h>
 #include "AccTimer.h"

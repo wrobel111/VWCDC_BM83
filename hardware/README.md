@@ -1,12 +1,14 @@
-# Audi CDC BT 3.9.3-0603
+# Audi CDC BT HW 0.1
 
-**26.12.2026 • KiCad 9.0.2 • prototyp do weryfikacji**
+**27.12.2026 • KiCad 9.0.2 • prototyp do weryfikacji**
+
+HW 0.1 to nowe oznaczenie rewizji 3.9.3 w wariancie 85 × 70 mm. Schemat elektryczny, rozmieszczenie elementów i dobór części pozostały bez zmian. Firmware CDC ma osobną numerację i pozostaje w wersji 1.2.
 
 W KiCadzie 9 otwórz [audi-cdc-bt.kicad_pro](audi-cdc-bt.kicad_pro) z katalogu `hardware/`. Zachowaj strukturę podkatalogów. Schemat obejmuje indeks i osiem arkuszy funkcjonalnych A3.
 
 ## Wariant dla KiCada 9
 
-Poprawiono zapis symbolu D16 (BAV99) w arkuszu złączy i w bibliotece symboli oraz przekonwertowano PCB i obudowy do formatu wersji 9. Nie zmieniono rewizji elektrycznej. Eksport KiCada 9.0.2 zachowuje wszystkie 192 elementy, 188 sieci i 622 przypisania pinów wersji 3.9.3. Porównano też pozycje, orientację, 656 pól, trzy strefy zakazu oraz obrys płytki.
+Poprawiono zapis symbolu D16 (BAV99) w arkuszu złączy i w bibliotece symboli oraz przekonwertowano PCB i obudowy do formatu wersji 9. Nie zmieniono rewizji elektrycznej. Eksport KiCada 9.0.2 zachowuje wszystkie 192 elementy, 188 sieci i 622 przypisania pinów wersji HW 0.1. Porównano też pozycje, orientację, 656 pól, trzy strefy zakazu oraz obrys płytki.
 
 W tym projekcie tabela `fp-lib-table` kieruje używane nazwy bibliotek do lokalnych podzbiorów. Katalog `Lib9` zawiera 29 obudów, a `AudiCDC.pretty` kolejne cztery. Biblioteki globalne pozostają bez zmian. Modele 3D są opcjonalne i nie wchodzą w skład paczki. Po ewentualnej zmianie liczby warstw sprawdź zasięg stref zakazu U3 i U13.
 
@@ -14,7 +16,7 @@ W tym projekcie tabela `fp-lib-table` kieruje używane nazwy bibliotek do lokaln
 
 ## Wariant PCB 85 × 70 mm • 26.12.2026
 
-Zachowano schemat, obudowy, obrót elementów, przypisania sieci, reguły projektu, BOM i oprogramowanie rewizji 3.9.3. Nowe rozmieszczenie ma 5950 mm² powierzchni laminatu zamiast 9000 mm². Obrys zmniejszono o 15 mm na szerokość i 20 mm na wysokość. Pozostawiono cztery warstwy i montaż od góry.
+Zachowano schemat, obudowy, obrót elementów, przypisania sieci, reguły projektu, BOM i oprogramowanie. Nowe rozmieszczenie ma 5950 mm² powierzchni laminatu zamiast 9000 mm². Obrys zmniejszono o 15 mm na szerokość i 20 mm na wysokość. Pozostawiono cztery warstwy i montaż od góry.
 
 - Z 182 obudów usunięto powtórzony tekst odwołujący się do oznaczenia elementu. Każda z 192 pozycji ma jedno widoczne oznaczenie. Dla J1, J2, J4 oraz JP6–JP8 jest ono na F.Silkscreen. Pozostałe 186 opisów jest na F.Fab. Przy ponownym wczytaniu obudów ze standardowych bibliotek sprawdź, czy pola tekstowe nie wróciły.
 - Anteny wystają poza górę laminatu. Uwzględnij ok. 10 mm dodatkowej wysokości dla modułów oraz zapas na obudowę, przewody, zatrzaski i dostęp serwisowy. Przed trasowaniem sprawdź dopasowanie mechaniczne. Wydruk 1 do 1 jest na stronie 2 planu.
@@ -46,7 +48,7 @@ Zachowano schemat, obudowy, obrót elementów, przypisania sieci, reguły projek
 
 Po wybraniu CDC przewidziano sekwencję CD6 → CD1 → CD6 → CD1 → CD6 w ciągu 5 s. Serwisowo przytrzymaj SW2 przez 5 s po starcie aplikacji. Zworki BM83 pozostają w pozycji pracy. Detektor i warunki integracji znajdują się w [firmware/OTA](../firmware/OTA/). Połączenie tego modułu z aplikacją CDC i obsługa aktualizacji pozostają do wykonania. Szkic PowerHold służy wyłącznie do oddzielnych prób zasilania.
 
-## Złącza UART w wersji 3.9.3
+## Złącza UART w wersji HW 0.1
 
 J1 i J4 to pionowe listwy 1×3 o rastrze 2,54 mm. Patrząc od strony elementów, z antenami u góry, pin 1 jest na górze i ma kwadratowe pole. Użyj trzech sąsiednich styków adaptera GZU V2.2 lub HW-597 i przewodu 1 do 1. Kierunki RX i TX na laminacie opisują płytkę.
 
@@ -65,7 +67,7 @@ J1 i J4 to pionowe listwy 1×3 o rastrze 2,54 mm. Patrząc od strony elementów,
 
 Po odłączeniu zasilania przenieś kontakt TEL-MUTE z pozycji 11 do wolnej pozycji 15 we wtyku X1. Styk 11 pozostaw pusty. Nie mostkuj obu pinów. Posługuj się numerami gniazd na obudowie wtyku. Rysunek PCB przedstawia widok od góry płytki. Przed podłączeniem sprawdź ciągłość przewodu do wejścia wyciszenia radia i upewnij się, że nie ma zwarcia z sąsiednimi stykami 14 (IGN) i 16 (+12 V).
 
-| Styk | 3.9 | 3.9.3 |
+| Styk | 3.9 | HW 0.1 |
 |---|---|---|
 | X1.7 | NC | NC |
 | X1.11 | RADIO_TEL_MUTE | NC |
@@ -83,15 +85,15 @@ W wariancie 85 × 70 mm D10 leży obok X1.15. Sprawdź trasę do Q3 i krótki po
 |---|---|
 | [audi-cdc-bt.kicad_sch](audi-cdc-bt.kicad_sch) | Schemat główny z ośmioma arkuszami funkcjonalnymi |
 | [audi-cdc-bt.kicad_pcb](audi-cdc-bt.kicad_pcb) | Edytowalne rozmieszczenie wszystkich 192 pozycji z przypisanymi sieciami. Brak tras i wylewek |
-| [Audi-CDC-BT-v3.9.3-schemat.pdf](../docs/Audi-CDC-BT-v3.9.3-schemat.pdf) | Wydruk schematu |
-| [Audi-CDC-BT-v3.9.3-PCB-85x70.pdf](../docs/Audi-CDC-BT-v3.9.3-PCB-85x70.pdf) | Mapa, założenia mechaniczne i wydruk pól 1 do 1 oraz skrót serwisu i OTA na stronie 3 |
-| [Audi-CDC-BT-v3.9.3-BOM.xlsx](../manufacturing/BOM/Audi-CDC-BT-v3.9.3-BOM.xlsx) | Zestawienie SMT z linkami do katalogu, pozostałe pozycje i pełny wykaz |
-| [BOM-v3.9.3-0603.csv](../manufacturing/BOM/BOM-v3.9.3-0603.csv) | Wszystkie oznaczenia, wartości, kody i sposób montażu |
-| [JLCPCB-v3.9.3-SMT.csv](../manufacturing/BOM/JLCPCB-v3.9.3-SMT.csv) | 48 kodów dla JLCPCB, 165 elementów na płytkę |
-| [Poza-JLCPCB-v3.9.3.csv](../manufacturing/BOM/Poza-JLCPCB-v3.9.3.csv) | Montaż własny, C51, DNP, pola i zworki |
-| [GPIO-v3.9.3-0603.csv](../docs/GPIO-v3.9.3-0603.csv), [Zlacza-v3.9.3-0603.csv](../docs/Zlacza-v3.9.3-0603.csv) | GPIO bez zmian. Nowe pola J2 i usunięcie złącza J3 względem 3.9.2 |
-| [Kontrola-sieci-3.9.3.csv](../docs/checks/Kontrola-sieci-3.9.3.csv) | Wyniki porównania pinów każdej sieci z przewidzianymi zmianami względem 3.9.2 |
-| [ERC-v3.9.3.txt](../docs/checks/ERC-v3.9.3.txt), [DRC-rozmieszczenie-3.9.3.json](../docs/checks/DRC-rozmieszczenie-3.9.3.json) | Wyniki KiCad, w tym wykaz pozostałych połączeń |
+| [Audi-CDC-BT-HW-0.1-schemat.pdf](../docs/Audi-CDC-BT-HW-0.1-schemat.pdf) | Wydruk schematu |
+| [Audi-CDC-BT-HW-0.1-PCB-85x70.pdf](../docs/Audi-CDC-BT-HW-0.1-PCB-85x70.pdf) | Mapa, założenia mechaniczne i wydruk pól 1 do 1 oraz skrót serwisu i OTA na stronie 3 |
+| [Audi-CDC-BT-HW-0.1-BOM.xlsx](../manufacturing/BOM/Audi-CDC-BT-HW-0.1-BOM.xlsx) | Zestawienie SMT z linkami do katalogu, pozostałe pozycje i pełny wykaz |
+| [BOM-HW-0.1-0603.csv](../manufacturing/BOM/BOM-HW-0.1-0603.csv) | Wszystkie oznaczenia, wartości, kody i sposób montażu |
+| [JLCPCB-HW-0.1-SMT.csv](../manufacturing/BOM/JLCPCB-HW-0.1-SMT.csv) | 48 kodów dla JLCPCB, 165 elementów na płytkę |
+| [Poza-JLCPCB-HW-0.1.csv](../manufacturing/BOM/Poza-JLCPCB-HW-0.1.csv) | Montaż własny, C51, DNP, pola i zworki |
+| [GPIO-HW-0.1-0603.csv](../docs/GPIO-HW-0.1-0603.csv), [Zlacza-HW-0.1-0603.csv](../docs/Zlacza-HW-0.1-0603.csv) | GPIO bez zmian. Nowe pola J2 i usunięcie złącza J3 względem 3.9.2 |
+| [Kontrola-sieci-HW-0.1.csv](../docs/checks/Kontrola-sieci-HW-0.1.csv) | Wyniki porównania pinów każdej sieci z przewidzianymi zmianami względem 3.9.2 |
+| [ERC-HW-0.1.txt](../docs/checks/ERC-HW-0.1.txt), [DRC-rozmieszczenie-HW-0.1.json](../docs/checks/DRC-rozmieszczenie-HW-0.1.json) | Wyniki KiCad, w tym wykaz pozostałych połączeń |
 | [firmware](../firmware/) | Test podtrzymania zasilania i detektor żądań OTA z testami. Zasady integracji opisano w [instrukcji OTA](../firmware/OTA/README.md) |
 
 ## Rozwiązania zachowane z 3.9
